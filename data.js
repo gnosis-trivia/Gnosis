@@ -346,7 +346,7 @@ S^hu^5^^Heartbeats^4fBKbZeyVYREUO6BY445c4
 S^hu^5^^Mountain^3J5pHcTdZQ13FYoax9BvAE
 S^hu^4^^Like an Avalanche^3LJth4oqd1KRzwW234yMxC
 S^hu^4^^Bones^3pUaJUzoqfmkTTK2VZ8fIC
-S^hu^5^^Rhythms of Grace
+S^hu^5^^Rhythms of Grace^39LZgnxpjV4SV9QMcskipe
 S^hu^5^^Go^05mlGXaZieja1IT8LOK9FA
 S^hu^5^^Light Will Shine^4ggH0r1IdAyfjQqC0CHHse
 S^hu^4^^Say the Word^3wsSJzxoAQYvMW891948TB
@@ -573,7 +573,7 @@ S^ct^4^^You Are My King (Amazing Love)|Amazing Love^4Hb3ziGF9ix2vGCOy6ujXz
 S^ct^5^^Doesn't He|Doesnt He^1re3ARSEiDfRxUTKKlbI8k
 S^ct^5^^Jesus Saves^3yJEDyVr6QptXTIwAZdLOD
 S^ct,bl^4^^I See You^5WJbUQV3FbzOxB4tA7yiXF
-S^pw^5^^Grace
+S^pw^5^^Grace^41mfBtsAJYZSFmsTueHGis
 S^pw^5^^I Will Wait for You There^11pgvs6OxadOORDKefJCsw
 S^pw^5^^Mystery^15agvGOY5DQgZeWkHAvQDt
 S^pw^5^^True Love^50E4l5SD7DOEIF5JTPTJNF
@@ -588,86 +588,86 @@ S^pw^5^^Glory^1NEKCQ4GgeuLcCdiaRiRdR
 S^pw^5^^My All in All^12MyV6NyImQCOtSwqgXzHE
 S^pw^5^^Till I Found You^25IoE56q1MkFfIcg2vmJFF
 S^pw^5^^You Cannot Be Stopped^3QMwYjjg2r9jdzj6w6vR6e
-S^pw^5^m^Behold
+S^pw^5^m^Behold^3J4ErAzX6JRdytElAP4iXg
 S^pw^5^m^This Is Our God (Phil Wickham)|This Is Our God^365fchCf6KIm5uEbEGplKz
 S^pw^5^^The Jesus Way^5PVVQO4c7O3OjDhYXUBaoa
 S^pw^5^m^Angels (Glory to God)^53Qnq1zDfSlzSLyZmnW2BW
-S^pw^5^^Shepherd Boy
-S^pw^5^^The King Is in the Room
-S^pw^5^^What an Awesome God
-S^pw^5^^Homesick for Heaven
-S^pw^5^^Fear Has No Power
+S^pw^5^^Shepherd Boy^47F7eUXANDEPOoK35cB8A7
+S^pw^5^^The King Is in the Room^7g5XHIyUEAOIAVgQvPx7uW
+S^pw^5^^What an Awesome God^1xWbTzKGPzA9HFEk6FzK0v
+S^pw^5^^Homesick for Heaven^0lrvPz13hdj13Ip4hhCFbY
+S^pw^5^^Fear Has No Power^5qAyWUBOFddeqZ0PRVNoKu
 S^pw^5^^It Really Is Amazing Grace^5AyPki0wWZWid3L75qtNPZ
-S^pw^5^^Everyday Hallelujah
-S^pw^5^^Then Christ Came
+S^pw^5^^Everyday Hallelujah^76NFX7R3TnrI4XbVg2VhIu
+S^pw^5^^Then Christ Came^2lyhmdzDdJuXyKprsxCQ07
 S^pw^5^^Song in My Soul^6VXKJtFzViu3AQLL4cPkEl
-S^pw^5^^How Great Is Your Love
-S^pw^5^^It's Always Been You|Its Always Been You
-S^pw^5^^Reason I Sing
-S^pw^5^^Song of the Saints
-S^pw^5^^God Is Good
-S^pw^5^^Able
-S^pw^5^^Running to a Runaway
-S^pw^5^^Psalm 8
-S^pw^5^^Follow the Light
+S^pw^5^^How Great Is Your Love^1bXgMtdwYuFAPApWxGbS17
+S^pw^5^^It's Always Been You|Its Always Been You^5Tc2hNyood20vuKm89NeCf
+S^pw^5^^Reason I Sing^6nj3iKnwjZVdZBqMLW3zw2
+S^pw^5^^Song of the Saints^3HRyecMDfOKAx9ol1Y3FXS
+S^pw^5^^God Is Good^7wLBh4Ezyv45rCK0RqhgCn
+S^pw^5^^Able^0EOQlu4DtYOe6AhtWgVmfZ
+S^pw^5^^Running to a Runaway^5LQ9sggtmciQlOQmV79wDA
+S^pw^5^^Psalm 8^4gMXtvbTCGhvnMll5QR8F3
+S^pw^5^^Follow the Light^6k8v8rLPr0uAxP4cHbF2ZM
 S^pw^5^^Eyes for You (Psalm 141)|Eyes for You
-S^pw^5^^Messiah
-S^pw^5^^Your Name
-S^pw^5^^Because of Your Love
-S^pw^5^^One Who Overcomes
+S^pw^5^^Messiah^2wHOa3NZ7WD9XNMEsB1If7
+S^pw^5^^Your Name^3kArdpMRRVjhumY2fbig7T
+S^pw^5^^Because of Your Love^7LzMr2qWGN6w0zmqa8Zzom
+S^pw^5^^One Who Overcomes^0kWYWG0nj0c4DX3W80zp9O
 S^pw,mcm^4^^Worthy of My Song (Worthy of It All)|Worthy of My Song^3EmRQKvvxTg0Zi3txjd2IB
 S^pw,bl^5^^People of Heaven^6mlQA9lbTbVlwKPwWGfjcI
 S^pw,bl^5^^Where I'm Standing Now|Where Im Standing Now^3JBMyUHHYz30GCpJL99zGX
-S^ld^5^^Back to God
-S^ld^5^^Turbulent Skies
-S^ld^5^^Let It Be a Hallelujah
-S^ld^5^^You Lead Me
+S^ld^5^^Back to God^2NVpnIochSgK1nN8K6ZgW2
+S^ld^5^^Turbulent Skies^42QA59YtaWyuRu3H94SUXY
+S^ld^5^^Let It Be a Hallelujah^5AghoJrCWnWgT9bFhNXjcs
+S^ld^5^^You Lead Me^2aDNgEU3yj4vUnh5ZWq4tD
 S^ld^5^^I Will Be Here
 S^ld^5^^Hard Love
 S^ld^4^^Peace Be Still^6zvSkAEtFZIJD7kVeo5by4
-S^ld^5^^Come Back Home
-S^ld^5^^A Place Called Earth
-S^ld^5^^Desperate
-S^ld^5^^Loyal
-S^ld^5^^I Am Yours
-S^ld^5^^My Revival
-S^ld^5^^This Girl
-S^ld^5^^Rebel Heart
-S^ld^5^^Inevitable
-S^ld^5^^To Know Me
-S^ld^5^^Kaleidoscope Jesus
+S^ld^5^^Come Back Home^5qpEtUsEI1VkG63MNlRrAC
+S^ld^5^^A Place Called Earth^1mCFm5bKabZvwCUAoYMdcN
+S^ld^5^^Desperate^6VoT2qfMbAduFP8vUHlhjI
+S^ld^5^^Loyal^4iSuHgEM8j1FclJNKqHUKp
+S^ld^5^^I Am Yours^2X41aScxRyRugn58NRKzqF
+S^ld^5^^My Revival^2ETNpXQcDLj2WIy93fPmEm
+S^ld^5^^This Girl^3bmM9wmFXk30d0pWZRozU2
+S^ld^5^^Rebel Heart^3wz5E9rhjzBlp0Id2Kx6wc
+S^ld^5^^Inevitable^2Ni3LVPQiLAGUdMhCVitYX
+S^ld^5^^To Know Me^7LvCq4tN8BweqUpfd8Zeeo
+S^ld^5^^Kaleidoscope Jesus^32TUfVbxU32xLY3UYENZd8
 S^ld^5^^Watchmen
-S^ld^5^^Waiting
+S^ld^5^^Waiting^26WwwFoWQCkNWT0SI1IFHL
 S^ld^5^^New
-S^ld^5^^Be Okay
-S^ld^5^^Darkness Falls
-S^ld^5^^Nothing More
-S^ld^5^^Almost Human
-S^ld^5^^Close
-S^ld^5^^You Alone
+S^ld^5^^Be Okay^717CKNCKUdDL17beOjQQEi
+S^ld^5^^Darkness Falls^5TOVw6qfjP1JMETlhdd91W
+S^ld^5^^Nothing More^0csjBqk6ERmhld0GbfH4dS
+S^ld^5^^Almost Human^1dVWjFxNtwdWf3IftD4fCH
+S^ld^5^^Close^1PaTAWlv998QLFhfc4HuJ2
+S^ld^5^^You Alone^6IXrJrsj1sfISLs8mIJRrX
 S^mcm^5^^Breathe^0SIhzkTbpQiTUDeJ1YA1pv
 S^mcm^5^^No Longer Bound (I'm Free)|No Longer Bound^7JxHM7ioNtHLF2pJLcXHkp
 S^mcm^5^^Constant^0iNHti6FqdUvPEBvto6WsZ
 S^mcm^5^^All That I Need^4qRGQCvqygDcfVw8REV2Fz
-S^mcm^5^^Lift Me Up
+S^mcm^5^^Lift Me Up^2Bkh2dlIHqSbPbJhlja3xw
 S^mcm^5^^Diamond (I See the Glory)|Diamond^6l3QeX7dM6swS3ZuMsgPs5
-S^mcm^5^^Run 2 U|Run to You
-S^mcm^5^^You Are the Lord
-S^mcm^5^^I Need Help
-S^mcm^5^^Still Holy
-S^mcm^5^^King of Heaven (Reign Jesus Reign)|King of Heaven
-S^mcm^5^^Bless Me
-S^mcm^5^^Exodus
+S^mcm^5^^Run 2 U|Run to You^2PtFjEZQgKYaei2JsCU8xJ
+S^mcm^5^^You Are the Lord^2zcAYmalgGlI68D72QDq6p
+S^mcm^5^^I Need Help^2wZ6SbRGqB20wbWh4f25q0
+S^mcm^5^^Still Holy^4Cw36mfQ1z4JnjFOEtX4hP
+S^mcm^5^^King of Heaven (Reign Jesus Reign)|King of Heaven^37xFHgTuymcNEYB8V2YDR1
+S^mcm^5^^Bless Me^5fpKz6Ei4IQPNh4YhlGdbE
+S^mcm^5^^Exodus^3Xvw1rd3WZn4qLuiz1Veaj
 S^mcm,bl^5^^The Name^0c9rgoSFh7pY0p7ams1hMM
 S^mcm^5^^Your Way's Better|Your Ways Better
-S^mcm,ur^5^m^Remember (Maverick City)|Remember
+S^mcm,ur^5^m^Remember (Maverick City)|Remember^7HoKBaEzZTKQYEB75e9lo4
 S^mcm,ur,bl^5^^When I Lock Eyes With You^5xAJHK1Lf2tYljv6JQstv7
 S^mcm,bl^5^m^Closer (Maverick City)|Closer^786kFVhHYQ3zIgTHWo6WHQ
 S^mcm^5^^Make It Right^2hKrNvjSpqiOs7QhcNmJZI
-S^mcm^5^^Revelation 19:1
-S^mcm^5^^Heal Our Land / Come & Move|Come and Move
-S^mcm^5^^Jealous
-S^mcm^5^^Talkin Bout (Love)|Talkin Bout Love
+S^mcm^5^^Revelation 19:1^0L30TX8sqTOdN7OfNn1FHc
+S^mcm^5^^Heal Our Land / Come & Move|Come and Move^1TVlOcTf8nR0epxgHxaPt3
+S^mcm^5^^Jealous^1GNwLCf7O6S5YGiMVMgAqa
+S^mcm^5^^Talkin Bout (Love)|Talkin Bout Love^6tucWz1MYMswwWmwoM3JGw
 S^mcm^5^^God's Got Us|Gods Got Us
 S^mcm^5^^Praise You Through It
 S^mcm^5^^Love Made a Way
@@ -957,9 +957,9 @@ S^ur,ag^4^^The Earth Sings Worthy^2TDpmf1nPiu7drcI7LLJzW
 S^ur^5^^Rest
 S^ag^5^^Window for Glory to Slide In^2gayOlLoXdChGmHK3QDj3f
 S^ag,ur^5^^Love Note^3dzhfgsHS5fRRIqKj6HqDG
-S^ag^5^^Privilege
-S^ag^5^^Obsessed
-S^ag^5^^Behold the King^7mhgoLADF2GAdYFJQ4SaTr
+S^ag,ak^5^^Privilege
+S^ag,ak^5^^Obsessed
+S^ag,ak^5^^Behold the King^7mhgoLADF2GAdYFJQ4SaTr
 S^ag^5^^Everything You Ever Wanted
 S^ag^5^^Why So Serious^1GoW2qWCk4Q2VV0pgZRWfo
 S^ew,th^2^^Jesus Be the Name^50irUgP4UUg2s90ULqMGxe
@@ -1003,7 +1003,7 @@ S^ca^5^^My Inheritance
 S^ca^5^m^These Are the Days
 S^ca^5^^White Knuckled
 S^ca^4^^Only Jesus for My Pain^5bHxlhwBh0ZqUnp5VccIgy
-S^ca^3^p^Outsing the Angels
+S^ca^3^p^Outsing the Angels^al:3ZivZ6HyBnKTlVe5Nnk61k
 S^ca^5^^Prodigal God
 S^ca^5^^Blessed Be
 S^ca^5^^Here Right Now
@@ -1415,6 +1415,7 @@ W@2026-12-02^hymn^Name a hymn by Martin Luther^Martin Luther wrote “A Mighty F
 W@2026-12-03^hymn^Name a hymn or carol John Mason Neale wrote or translated^John Mason Neale wrote “Good King Wenceslas” (1853) while warden of Sackville College, an almshouse in East Grinstead.^O Come, O Come, Emmanuel|O Come O Come Emmanuel|Veni Emmanuel~1;Good King Wenceslas~1;Good Christian Men, Rejoice|Good Christian Men Rejoice|Good Christian Friends, Rejoice|Good Christian Friends Rejoice~2;All Glory, Laud and Honour|All Glory Laud and Honour|All Glory, Laud and Honor|All Glory Laud and Honor~2;Of the Father's Love Begotten|Of the Fathers Love Begotten|Of the Father's Heart Begotten~2;Jerusalem the Golden~3;Christ Is Made the Sure Foundation|Blessed City, Heavenly Salem~3;The Day of Resurrection~3;Come, Ye Faithful, Raise the Strain|Come Ye Faithful Raise the Strain~4;Art Thou Weary, Art Thou Languid|Art Thou Weary~4;A Great and Mighty Wonder~4;The Royal Banners Forward Go~4;Sing, My Tongue, the Glorious Battle|Sing My Tongue the Glorious Battle~5;Ye Sons and Daughters of the King|O Sons and Daughters, Let Us Sing|O Sons and Daughters~5;Christian, Dost Thou See Them|Christian Dost Thou See Them~5;O Happy Band of Pilgrims~5;Creator of the Stars of Night~5;Brief Life Is Here Our Portion~6;To Thee Before the Close of Day~6;O Blest Creator of the Light~6
 W@2026-12-04^hymn^Name a hymn Charles H. Gabriel wrote or set to music^Charles H. Gabriel had no formal musical training, yet he is said to have written or composed 7,000 to 8,000 songs.^His Eye Is on the Sparrow|His Eye Is On the Sparrow|The Sparrow Song~1;I Stand Amazed in the Presence|I Stand Amazed|My Saviour's Love|My Savior's Love~1;Higher Ground~1;Brighten the Corner Where You Are|Brighten the Corner~2;Since Jesus Came into My Heart|Since Jesus Came Into My Heart~2;Will the Circle Be Unbroken|Will the Circle Be Unbroken?~2;O That Will Be Glory|Oh That Will Be Glory|The Glory Song|Glory for Me~2;The Way of the Cross Leads Home~3;He Lifted Me~3;Send the Light~3;More Like the Master~4;Just When I Need Him Most~4;An Evening Prayer~4;He Is So Precious to Me~4;Pentecostal Power~5;Calling the Prodigal|God Is Calling the Prodigal~5;Jesus, Rose of Sharon|Jesus Rose of Sharon~5;Where the Gates Swing Outward Never~6;Awakening Chorus~6;Let the Sunshine In~6
 W@2026-12-05^hymn^Name a hymn by Frances Ridley Havergal^Frances Ridley Havergal composed the tune for “Golden Harps Are Sounding” as well as writing its words.^Take My Life and Let It Be|Take My Life~1;Like a River Glorious~2;I Gave My Life for Thee|I Gave My Life for You~2;Who Is on the Lord's Side?|Who Is on the Lord's Side|Who Is On the Lord’s Side~2;Lord, Speak to Me|Lord Speak to Me|Lord, Speak to Me, That I May Speak~3;I Am Trusting Thee, Lord Jesus|I Am Trusting Thee Lord Jesus|I Am Trusting Thee~3;Another Year Is Dawning~4;Golden Harps Are Sounding~4;True-Hearted, Whole-Hearted|True Hearted Whole Hearted|Truehearted Wholehearted~4;Thou Art Coming, O My Saviour|Thou Art Coming O My Saviour|Thou Art Coming, O My Savior~5;Master, Speak! Thy Servant Heareth|Master Speak Thy Servant Heareth|Master, Speak~5;Jesus, Master, Whose I Am|Jesus Master Whose I Am~5;In Full and Glad Surrender~5;I Could Not Do Without Thee~5;Standing at the Portal~5;Tell It Out Among the Heathen|Tell It Out Among the Nations|Tell It Out~5;Is It for Me, Dear Saviour?|Is It for Me Dear Saviour|Is It for Me, Dear Savior~6
+W@2026-12-06^hymn^Name a hymn William B. Bradbury set to music^William Bradbury set “Asleep in Jesus” to music in 1843, and it was sung at his own funeral in 1868.^Jesus Loves Me|Jesus Loves Me, This I Know~1;Just As I Am|Just As I Am, Without One Plea~1;Sweet Hour of Prayer~2;The Solid Rock|Solid Rock|My Hope Is Built|My Hope Is Built on Nothing Less~2;He Leadeth Me|He Leadeth Me, O Blessed Thought~2;Savior, Like a Shepherd Lead Us|Saviour, Like a Shepherd Lead Us|Savior Like a Shepherd~3;Holy Bible, Book Divine|Holy Bible Book Divine~5;Asleep in Jesus|Asleep in Jesus! Blessed Sleep~5;Even Me|Lord, I Hear of Showers of Blessing~5;My Latest Sun Is Sinking Fast~6;There Is No Name So Sweet on Earth~6;A Beautiful Land by Faith I See~6
 
 // ===== OLD TESTAMENT =====
 B^Genesis^Name a person in Genesis^Methuselah lived 969 years, the longest lifespan recorded in the Bible (Genesis 5:27).^Adam~1~Genesis 2:7;Eve~1~Genesis 3:20;Noah~1~Genesis 6:8;Abraham|Abram~1~Genesis 12:1;Joseph~1~Genesis 37:3;Isaac~2~Genesis 21:3;Jacob|Israel~2~Genesis 25:26;Sarah|Sarai~2~Genesis 17:15;Cain~2~Genesis 4:1;Abel~2~Genesis 4:2;Esau~3~Genesis 25:25;Rebekah|Rebecca~3~Genesis 24:15;Rachel~3~Genesis 29:6;Leah~3~Genesis 29:16;Lot~3~Genesis 11:27;Ishmael~3~Genesis 16:11;Methuselah~3~Genesis 5:27;Hagar~4~Genesis 16:1;Enoch~4~Genesis 5:24;Laban~4~Genesis 24:29;Judah~4~Genesis 29:35;Benjamin~4~Genesis 35:18;Reuben~4~Genesis 29:32;Seth~4~Genesis 4:25;Melchizedek~4~Genesis 14:18;Potiphar~4~Genesis 39:1;Ephraim~4~Genesis 41:52;Manasseh~4~Genesis 41:51;Tamar~5~Genesis 38:6;Dinah~5~Genesis 30:21;Shem~5~Genesis 6:10;Ham~5~Genesis 6:10;Japheth~5~Genesis 6:10;Lamech~5~Genesis 4:19;Nimrod~5~Genesis 10:8;Abimelech~5~Genesis 20:2;Terah~5~Genesis 11:26;Simeon~5~Genesis 29:33;Levi~5~Genesis 29:34;Dan~5~Genesis 30:6;Eliezer~5~Genesis 15:2;Keturah~6~Genesis 25:1;Zilpah~6~Genesis 29:24;Bilhah~6~Genesis 29:29;Asenath~6~Genesis 41:45;Enosh~6~Genesis 4:26;Jared~6~Genesis 5:18;Kenan~6~Genesis 5:9;Mahalalel~6~Genesis 5:12;Nahor~6~Genesis 11:26;Bethuel~6~Genesis 22:22;Er~6~Genesis 38:3;Onan~6~Genesis 38:4;Perez~6~Genesis 38:29;Tubal-cain|Tubal cain~6~Genesis 4:22;Jubal~6~Genesis 4:21;Issachar~6~Genesis 30:18;Zebulun~6~Genesis 30:20;Naphtali~6~Genesis 30:8;Gad~6~Genesis 30:11;Asher~6~Genesis 30:13
@@ -1527,6 +1528,7 @@ B@2026-11-30^Numbers^Name a place in the book of Numbers^Israel stopped at Kades
 B@2026-12-03^Isaiah^Name a nation or city Isaiah pronounces a burden or woe against^Isaiah named the Medes as Babylon's conquerors (Isaiah 13:17) long before Babylon fell in 539 BC.^Babylon~1~Isaiah 13:1~The burden of Babylon opens Isaiah's oracles against the nations;Egypt~1~Isaiah 19:1~The LORD rides on a swift cloud into Egypt;Assyria|Assyrian|Assyrians~2~Isaiah 10:5~God calls the Assyrian the rod of his anger;Moab~2~Isaiah 15:1~Ar and Kir of Moab laid waste in a night;Damascus|Syria~2~Isaiah 17:1~Damascus shall be a ruinous heap;Tyre~2~Isaiah 23:1~Howl, ye ships of Tarshish, for Tyre is laid waste;Edom|Idumea~3~Isaiah 34:6~A great slaughter in the land of Idumea;Philistia|Palestina|Philistines~3~Isaiah 14:29~Rejoice not, whole Palestina;Ethiopia|Cush~3~Isaiah 18:1~Woe to the land beyond the rivers of Ethiopia;Sidon|Zidon~3~Isaiah 23:4~Be thou ashamed, O Zidon;Ephraim|Samaria~3~Isaiah 28:1~Woe to the drunkards of Ephraim;Ariel|Jerusalem~4~Isaiah 29:1~Woe to Ariel, the city where David dwelt;Chaldeans|Chaldea~4~Isaiah 47:1~O daughter of the Chaldeans, sit in the dust;Arabia~4~Isaiah 21:13~The burden upon Arabia;Dumah|Seir~5~Isaiah 21:11~Watchman, what of the night;Kedar~5~Isaiah 21:16~All the glory of Kedar shall fail within a year;Dedan|Dedanim~5~Isaiah 21:13~Travelling companies of Dedanim lodge in the forest;Tema~5~Isaiah 21:14~Its people brought water to the thirsty fugitives;Desert of the sea~5~Isaiah 21:1~A burden on Babylon under a riddling name;Bozrah~5~Isaiah 34:6~The LORD hath a sacrifice in Bozrah
 B@2026-12-04^Judges^Name a place in the book of Judges^Bochim means “weepers”: Israel wept there when the angel of the LORD rebuked them (Judges 2:1–5).^Gaza~1~Judges 16:1~Samson carried off its city gates and later died there;Jerusalem~1~Judges 1:7~Adoni-bezek was brought there and died;Hebron|Kirjath-arba~2~Judges 1:10~Judah struck the Canaanites who dwelt there;Mount Tabor|Tabor~2~Judges 4:6~Deborah sent Barak to gather ten thousand men there;Shiloh~2~Judges 21:19~The house of God stood there, with a yearly feast;Bethel|Beth-el|Luz~2~Judges 1:23~The house of Joseph took it, once called Luz;River Kishon|Kishon~3~Judges 5:21~Its waters swept Sisera's army away;Valley of Sorek|Sorek~3~Judges 16:4~Delilah lived there;Timnath|Timnah~3~Judges 14:1~Samson saw a Philistine woman there and wanted her as wife;Zorah~3~Judges 13:2~Home town of Manoah, Samson's father;Shechem~3~Judges 9:6~Its men made Abimelech king;Mizpeh|Mizpah~3~Judges 11:34~Jephthah's daughter came out to meet him there;Gibeah~3~Judges 19:12~The Levite and his concubine lodged there;Dan|Laish~3~Judges 18:29~The Danites renamed the city Laish after their father;Lehi~4~Judges 15:9~Samson slew a thousand Philistines there with a jawbone;Hazor~4~Judges 4:2~King Jabin of Canaan reigned there;Bochim~5~Judges 2:5~Israel wept there after the angel's rebuke;Rock Etam|Etam|Rock of Etam~5~Judges 15:8~Samson dwelt in the top of the rock;Harosheth of the Gentiles|Harosheth|Harosheth-hagoyim~5~Judges 4:2~Sisera's home base;Thebez~6~Judges 9:50~A woman dropped a millstone on Abimelech there
 B@2026-12-05^1 Kings^Name a place in 1 Kings^Solomon's ships sailed from Ezion-geber to Ophir and brought back 420 talents of gold (1 Kings 9:26–28).^Jerusalem~1~1 Kings 11:42~Solomon reigned there over all Israel forty years;Mount Carmel|Carmel~1~1 Kings 18:19~Elijah faced the prophets of Baal there;Samaria~2~1 Kings 16:24~Omri bought the hill from Shemer and built the city;Horeb|Mount Horeb|Mount of God~2~1 Kings 19:8~Elijah went forty days and nights to reach it;Zarephath|Sarepta~2~1 Kings 17:9~A widow there fed Elijah and her meal and oil lasted;Brook Cherith|Cherith~2~1 Kings 17:3~Ravens fed Elijah beside it;Jezreel~2~1 Kings 21:1~Naboth's vineyard lay there beside Ahab's palace;Bethel|Beth-el~2~1 Kings 12:29~Jeroboam set up a golden calf there;Sheba~2~1 Kings 10:1~Its queen came to prove Solomon with hard questions;Lebanon~3~1 Kings 5:6~Cedars for Solomon's temple were cut there;Tyre~3~1 Kings 5:1~Hiram its king supplied Solomon's building work;Gibeon~3~1 Kings 3:4~Solomon offered a thousand burnt offerings at its high place;Shechem~3~1 Kings 12:1~Rehoboam went there to be made king;Ramoth-gilead|Ramoth Gilead|Ramoth in Gilead~3~1 Kings 22:3~Ahab went to war to take it back from Syria;Ophir~4~1 Kings 9:28~Solomon's ships fetched gold from there;Ezion-geber|Ezion Geber~4~1 Kings 9:26~Solomon built a navy of ships there on the Red Sea;Beersheba|Beer-sheba~4~1 Kings 19:3~Elijah fled there and left his servant;Brook Kishon|Kishon~4~1 Kings 18:40~Elijah slew the prophets of Baal beside it;Gihon~5~1 Kings 1:33~Solomon rode David's mule there to be anointed king;Tarshish|Tharshish~5~1 Kings 10:22~Its ships brought Solomon gold, ivory, apes and peacocks
+B@2026-12-06^2 Kings^Name a place in 2 Kings^Naaman scorned Jordan, preferring Abana and Pharpar, rivers of Damascus, yet dipped seven times and was clean (2 Kings 5:12–14).^Samaria~1~2 Kings 17:6~Assyria took it and carried Israel away captive;Jerusalem~1~2 Kings 25:1~Nebuchadnezzar besieged it in Zedekiah's ninth year;Jordan|River Jordan|Jordan River~1~2 Kings 5:14~Naaman dipped himself there seven times and was clean;Jericho~1~2 Kings 2:4~Elijah and Elisha went there before the whirlwind;Babylon~1~2 Kings 24:15~Jehoiachin was carried away captive there;Damascus~2~2 Kings 5:12~Naaman thought its rivers better than all Israel's waters;Mount Carmel|Carmel~2~2 Kings 4:25~The Shunammite woman found Elisha there;Shunem~2~2 Kings 4:8~A great woman there fed Elisha whenever he passed;Dothan~2~2 Kings 6:13~The Syrian king sent an army there to seize Elisha;Bethel|Beth-el~2~2 Kings 2:23~Youths mocked Elisha as he went up to it;Gilgal~3~2 Kings 2:1~Elijah set out from there before he was taken up;Nineveh~3~2 Kings 19:36~Sennacherib went home and dwelt there;Jezreel~3~2 Kings 9:30~Jezebel looked out of a window there as Jehu came;Lachish~3~2 Kings 18:14~Hezekiah sent word to Assyria's king there;Ekron~3~2 Kings 1:2~Ahaziah sent to enquire of its god Baal-zebub;Megiddo~4~2 Kings 23:29~Pharaoh-nechoh slew King Josiah there;Riblah~4~2 Kings 25:6~Zedekiah was brought there to the king of Babylon for judgment;Abana|Abanah~5~2 Kings 5:12~Naaman named this river of Damascus first;Pharpar~5~2 Kings 5:12~The second river of Damascus Naaman preferred;Sepharvaim~6~2 Kings 18:34~Rab-shakeh mocked the gods of this city
 
 // ===== NEW TESTAMENT =====
 B^Matthew^Name someone in Matthew's genealogy of Jesus^Matthew's genealogy names four women before Mary: Tamar, Rahab, Ruth and “Uriah's wife” Bathsheba (Matthew 1).^Abraham~1~Matthew 1:2;David~1~Matthew 1:6;Joseph~1~Matthew 1:16;Mary~1~Matthew 1:16;Isaac~2~Matthew 1:2;Jacob~2~Matthew 1:2;Solomon~2~Matthew 1:6;Ruth~2~Matthew 1:5;Judah~3~Matthew 1:2;Boaz~3~Matthew 1:5;Rahab~3~Matthew 1:5;Jesse~3~Matthew 1:5;Tamar~4~Matthew 1:3;Bathsheba|Uriah's wife~4~Matthew 1:6;Obed~4~Matthew 1:5;Hezekiah~4~Matthew 1:9;Josiah~4~Matthew 1:10;Perez~5~Matthew 1:3;Rehoboam~5~Matthew 1:7;Zerubbabel~5~Matthew 1:12;Jeconiah|Jehoiachin~5~Matthew 1:11;Asa~5~Matthew 1:7;Jehoshaphat~5~Matthew 1:8;Uzziah~5~Matthew 1:8;Ahaz~5~Matthew 1:9;Manasseh~5~Matthew 1:10;Jotham~6~Matthew 1:9;Amon~6~Matthew 1:10;Shealtiel~6~Matthew 1:12;Abiud~6~Matthew 1:13;Eliakim~6~Matthew 1:13;Azor~6~Matthew 1:13;Zadok~6~Matthew 1:14;Akim|Achim~6~Matthew 1:14;Eliud~6~Matthew 1:14;Eleazar~6~Matthew 1:15;Matthan~6~Matthew 1:15;Nahshon~6~Matthew 1:4;Salmon~6~Matthew 1:4;Ram~6~Matthew 1:3;Hezron~6~Matthew 1:3;Zerah~6~Matthew 1:3;Amminadab~6~Matthew 1:4;Abijah~6~Matthew 1:7;Joram~6~Matthew 1:8
@@ -1692,5 +1694,6 @@ C@2026-12-02^Daniel^Name a place in Daniel's story^In the third year of Cyrus, D
 C@2026-12-03^Gideon^Name a place in Gideon's story^Gideon's army camped by the well of Harod, where only 300 men lapped water like dogs (Judges 7:1–7).^Winepress|The winepress~1~Judges 6:11~Gideon threshed wheat there to hide it from Midian;Ophrah~3~Judges 6:11~Gideon's home town, where the angel found him;Oak|Oak tree~4~Judges 6:11~The angel of the LORD sat under it in Ophrah;Jehovah-shalom|Altar|The LORD is peace~3~Judges 6:24~The altar Gideon built and named in Ophrah;Valley of Jezreel|Jezreel~3~Judges 6:33~Midian and Amalek camped there against Israel;Well of Harod|Harod|Spring of Harod~2~Judges 7:1~Gideon's army camped beside it;Hill of Moreh|Moreh~4~Judges 7:1~Midian's camp lay north of Gideon by this hill;Mount Gilead|Gilead~4~Judges 7:3~Gideon sent the fearful home from there;Jordan|Jordan River|River Jordan~2~Judges 8:4~Gideon crossed it with his three hundred, faint yet pursuing;Succoth~3~Judges 8:5~Its men refused bread to Gideon's weary army;Penuel|Peniel~3~Judges 8:17~Gideon beat down its tower;Karkor~6~Judges 8:10~Zebah and Zalmunna camped there with fifteen thousand men;Beth-barah~5~Judges 7:24~Gideon told Ephraim to seize the waters there;Rock Oreb|Rock of Oreb~4~Judges 7:25~Prince Oreb of Midian was slain there;Winepress of Zeeb~4~Judges 7:25~Prince Zeeb of Midian was slain there;Beth-shittah~6~Judges 7:22~The fleeing Midianite host ran there;Abel-meholah~5~Judges 7:22~Midian fled toward its border;Mount Ephraim|Ephraim~4~Judges 7:24~Gideon sent messengers there to rally its men;Shechem~4~Judges 8:31~Gideon's concubine, mother of Abimelech, lived there;Jogbehah~6~Judges 8:11~Gideon went up east of Nobah and Jogbehah to strike Midian
 C@2026-12-04^Paul^Name a ruler, official or council Paul faced^Standing before King Agrippa, Paul said he was not disobedient unto the heavenly vision (Acts 26:19).^Felix|Governor Felix|Antonius Felix~1~Acts 24:24~Paul reasoned before him of faith in Christ;Festus|Porcius Festus~1~Acts 25:12~He told Paul, unto Caesar shalt thou go;Agrippa|King Agrippa|Herod Agrippa~1~Acts 26:28~He said Paul almost persuaded him to be a Christian;Caesar|Nero|The emperor~2~Acts 25:11~Paul appealed to him as a Roman citizen;Sanhedrin|Council|The council~2~Acts 23:1~Paul told it he had lived in all good conscience;Gallio~2~Acts 18:12~Deputy of Achaia who refused to judge Paul's case;Sergius Paulus~3~Acts 13:7~Deputy of Cyprus who desired to hear the word;Ananias the high priest|Ananias|High priest~3~Acts 23:2~He ordered Paul struck on the mouth;Claudius Lysias|Lysias|Chief captain~3~Acts 23:26~The commander who sent Paul safely to Felix;Julius|Julius the centurion~3~Acts 27:1~Centurion who guarded Paul on the voyage to Rome;Publius~3~Acts 28:7~Chief man of Malta whose father Paul healed;Bernice~4~Acts 25:23~She came with Agrippa in great pomp to hear Paul;Drusilla~4~Acts 24:24~Felix's Jewish wife, who heard Paul with him;Magistrates of Philippi|Magistrates|Philippian magistrates~4~Acts 16:22~They had Paul and Silas beaten and jailed;Areopagus|Mars Hill|Mars' hill~4~Acts 17:19~Athenians brought Paul there to explain his new doctrine;Aretas|King Aretas~5~2 Corinthians 11:32~His governor in Damascus sought to arrest Paul;Town clerk of Ephesus|Town clerk|Townclerk~5~Acts 19:35~He calmed the riot in Ephesus;Chief of Asia|Asiarchs|Asiarch~6~Acts 19:31~Friendly officials who warned Paul away from the theatre
 C@2026-12-05^Joseph^Name something from the dreams Joseph had or interpreted^Before interpreting the butler's and baker's dreams, Joseph said interpretations belong to God (Genesis 40:8).^Sheaves|Sheaf|Sheaves of grain~1~Genesis 37:7~His brothers' sheaves bowed to his sheaf in his first dream;Sun, moon and eleven stars|Sun moon and stars|Eleven stars|Stars~1~Genesis 37:9~They bowed to Joseph in his second dream;Fat cows|Seven fat cows|Fat kine|Well favoured kine~1~Genesis 41:2~Pharaoh saw seven fat cows come up out of the river;Thin cows|Lean cows|Seven lean cows|Lean kine~1~Genesis 41:3~Seven lean cows came up and ate the fat ones;Seven years of famine|Famine~1~Genesis 41:30~Joseph said the lean cows and thin ears meant famine;Seven years of plenty|Plenty~2~Genesis 41:29~Joseph said the fat cows and good ears meant plenty;Ears of corn|Good ears|Seven good ears|Ears of grain|Grain~2~Genesis 41:5~Pharaoh's second dream began with seven good ears;Thin ears|Seven thin ears|Blasted ears~2~Genesis 41:6~Seven thin ears sprang up after the good ones;Vine~2~Genesis 40:9–10~The chief butler dreamed of a vine before him;Three branches~3~Genesis 40:10~The vine in the butler's dream had three branches;Grapes|Clusters of grapes~3~Genesis 40:10~The butler's vine brought forth ripe grapes;Pharaoh's cup|Cup~3~Genesis 40:11~The butler pressed grapes into Pharaoh's cup;Three baskets|White baskets|Baskets~2~Genesis 40:16~The baker carried three white baskets on his head;Birds~3~Genesis 40:17~Birds ate from the baker's basket, foretelling his death;Bakemeats|Baked goods|Bread~4~Genesis 40:17~The top basket held bakemeats for Pharaoh;Three days~4~Genesis 40:12~Joseph said the three branches were three days;River|Nile|River Nile~4~Genesis 41:1~Pharaoh dreamed he stood by the river;East wind~5~Genesis 41:6~It blasted the thin ears in Pharaoh's dream;Meadow|Reed grass~6~Genesis 41:2~The fat cows fed in a meadow
+C@2026-12-06^Nehemiah^Name a gate of Jerusalem in Nehemiah's story^Nehemiah went out by night through the gate of the valley to view the broken walls (Nehemiah 2:13–15).^Sheep gate~1~Nehemiah 3:1~Eliashib the high priest and the priests built it first;Fish gate~2~Nehemiah 3:3~The sons of Hassenaah set up its beams, doors and bars;Water gate~2~Nehemiah 8:1~The people gathered before it to hear Ezra read the law;Valley gate|Gate of the valley~2~Nehemiah 2:13~Nehemiah rode out through it by night to view the walls;Dung gate|Dung port|Refuse gate~2~Nehemiah 3:14~Malchiah the son of Rechab repaired it;Fountain gate|Gate of the fountain~3~Nehemiah 3:15~Shallun repaired it by the pool of Siloah;Old gate~3~Nehemiah 3:6~Jehoiada and Meshullam laid its beams and set up its doors;Horse gate~3~Nehemiah 3:28~The priests repaired the wall above it;East gate~3~Nehemiah 3:29~Shemaiah the son of Shechaniah was its keeper;Gate of Ephraim|Ephraim gate~4~Nehemiah 8:16~People made booths in its street at the feast;Prison gate~5~Nehemiah 12:39~The thanksgiving choirs stood still there at the dedication;Gate Miphkad|Miphkad gate|Muster gate|Inspection gate~5~Nehemiah 3:31~Malchiah the goldsmith's son repaired the wall opposite it
 
 `;
