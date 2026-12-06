@@ -1256,7 +1256,7 @@ S^ag,ak^5^^Deep^0THcqMeQa1NSviF64C5NG5
 S^ag,ak^5^^Honest Thoughts
 S^ag,ak^5^^Father God^3wa22hzSHvJxXs4dIu7g0j
 S^ag,ak^5^^U R Everything|You Are Everything^76M6puOExwaIykDk0Lo0K8
-S^ak^5^^The Perfect Love of Jesus|Perfect Love of Jesus
+S^ak^5^^The Perfect Love of Jesus|Perfect Love of Jesus^5R7MwLBKlUPzRptEuQFY1I
 S^th^5^^I'll Be Ready|I Will Be Ready^al:5Ux7nchzxdGHPkr10dk6AP
 S^th^5^^Hidden Here^al:5Ux7nchzxdGHPkr10dk6AP
 S^th^5^^Music to My Ears^6x1APDtLvaIbxOYgrEFLfh
