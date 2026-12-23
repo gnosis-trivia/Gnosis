@@ -18,7 +18,7 @@ S^ld^5^p^These Are the Days^1q0wedPkneGdUoC23sH31E
 S^ld^5^^Remember^6RKokm1sHP912OrxAbMXB7
 S^ld^5^^Here's My Heart^46Ei4rKnm0nvxaPHECmeSb
 S^ld^5^^Salt & Light|Salt and Light^4aSBovoR21c4zEIPn4CeFq
-S^ld^6^^Your Wings
+S^ld^6^^Your Wings^50xNWlzb3BOyCUgjB2nlv8
 S^ak,ld^3^^Time^2OXWcPKO4Bzo4O17OvGkD0
 S^mcm^1^^Promises^0aZFEiDKLK2B4gzPaGCZVm
 S^ew,mcm^1^^Jireh^1goiRWxiG3GTlODrdDZ7NR
@@ -196,7 +196,7 @@ S^taya^4^^Take Heart (Again)
 S^taya^4^^All Eyes on You^al:1mVMcsbi2aYFXH9AWm7O95
 S^taya^4^^All About Jesus^0x5ugBYRJdwofLoiPoKsYq
 S^taya^4^^One and Only^172JQZdktreqeypBvOuXNL
-S^taya^4^^The Glory of God
+S^taya^4^^The Glory of God^6Kq56cMRnkUkwm80NHLohZ
 S^taya^5^^The Reminder^4ud36QHbIFElKuP3tgGPxB
 S^taya^5^^Child of God^0WK6xqxtaPLMvhHualdnI0
 S^taya^5^^Jesus Over Everything^4gv03yikFUrqD4CxGlSaxB
@@ -391,7 +391,7 @@ S^cw^4^^Worthy of It All^6AcReG4UWPWnNDhIYMTZV2
 S^hyf^4^p^Highs & Lows|Highs and Lows^4PvevgVjan0gQGyJ665gye
 S^ew^4^^Nothing Is Wasted^60kCFehM76Jcwje5hglh5F
 S^ew^5^^Grace So Glorious^1Cz9GFuqKYaqj1XiRm4714
-S^ew^5^^Last Word
+S^ew^5^^Last Word^3FkDFHWpNAjgQXmm5Yewww
 S^ew,th^4^^When Wind Meets Fire^7ymQvrauqbRfH30XVkmIs2
 S^bl^4^^The Jesus I Know Now^al:7lnIDIoFSoHRRx2XJTsxju
 S^bl^5^^Just Believe^4wudj4XYQ1dqmK2vcZwudU
@@ -400,7 +400,7 @@ S^msc^3^p^This Is How I Thank the Lord^7rnxq1CYiUcyantSVOSKiC
 S^msc^4^^Eyes on You^2q0UHOP7ePGLcqjwF9wBSV
 S^msc^5^^How Beautiful^0J9TFCYyjLHYJOcenwxblB
 S^msc^5^^Now & Forever|Now and Forever^34HXIZhd4AcxRKvrKS1GJD
-S^msc,mcm^5^m^Not Afraid
+S^msc,mcm^5^m^Not Afraid^2ItYWnupt9AXXEXRifKg6O
 S^msc^4^^Maker of the Heavens^2hEO8fZ3xN6ge4a794Fa4j
 S^msc^4^^Never Let Me Down^1R1TTzq1Z8fP12zgTT1j0V
 S^msc^4^^Matter^0e3X2mIIO93yKhFYnPuLcF
@@ -450,14 +450,14 @@ S^ew^4^^What I See^5RyfitgMVnJHdabHb13Rgv
 S^ew^5^^This Is the Kingdom^4q5a9GeLsC18tVDy40JxaM
 S^ew^5^^In Your Presence^3u1SP3HdnZenKTLh6GGw1F
 S^ew^5^^Jesus I Come^1pyv4TvmufPTYOFQFWMXOF
-S^ew^5^^Overcome
-S^ew^5^^Uncontainable Love
+S^ew^5^^Overcome^1f5KIqQTDinSwnqQHsaNmn
+S^ew^5^^Uncontainable Love^1y0nykuS3qyxDSIIB1JWmw
 S^ew^5^^Here in the Presence^6BVIjNCoqSbZmr17BZfEuj
 S^ew^5^^Paradoxology^47wMld6IsjIhHoopVjGpzA
 S^ew^5^^Mighty God (Another Hallelujah)|Mighty God^63blOW9JtHI5dYcKuN8yhy
 S^ew^5^^Gone^2A0GDEZCIvKq38kj2SgENg
 S^ew^5^^It Is So^7rVrwI6qusX75vKxGK2dyv
-S^ew^5^^Love Won't Give Up|Love Wont Give Up
+S^ew^5^^Love Won't Give Up|Love Wont Give Up^2wHyU3lXYds9CGhp53FTbl
 S^ew^5^^What Would You Do^1XXvVenaTk4wDPcJqFdOSQ
 S^ew^5^^There Is a King^3Y5x0gEBvdQqGQhjeHpAiW
 S^ew^5^^No One Beside^7e4TQIMsnIOwU6nquFdmso
@@ -501,9 +501,9 @@ S^bw^5^^In Your Light^6YSpRpBBj4SH80utWcvJNf
 S^bw,bjj^5^^Forgiven^4w5ad3dbrzTxbaAoXrMNuX
 S^bw^5^^Anchor^57mFkmWIxpBGBOWVQ1VDjp
 S^bw^5^^Who Can Compare to You^3FyGfAMY8o0JQlf7fyaOWD
-S^bw,bjj^4^^Heaven Come
+S^bw,bjj^4^^Heaven Come^0SpJWN9XOeEP4praahXD1j
 S^bw^4^^You Came (Lazarus)|You Came^5kuKaWTcmm832AGcix6YNU
-S^bw^5^^Tides
+S^bw^5^^Tides^4mB1euRKEGSe7O1tVKNbuk
 S^bw^5^^Ascend^5HZHNGuhy5eSA8sukc68XN
 S^bw^5^^Breaking Through^1XZu1sXunX4xYRUTJ9hhuM
 S^bw^5^^Come Awaken Love^1ycPepCH3EVBKMz6KoFyDx
@@ -519,7 +519,7 @@ S^bw^5^^The War Is Over^0DLtLchJHT0A69C4gxHCIj
 S^bw^5^^There Is a Name^6PMswDRDWlny2idxjte50f
 S^bw^5^^Promises Never Fail^2Lj58fGWpmUHbL8RuNbku3
 S^bw^5^^Every Crown^0YUZcMXrNw99Q0gGcHpqHy
-S^bw^5^^How Great a King
+S^bw^5^^How Great a King^6tr0DXnDAqGT0P8ku6omga
 S^bw^5^^Christ Is Risen^0jN5Bz1bXX0AJJbJoCOAfd
 S^bw^5^^The Lamb (Alleluia)|The Lamb^1PA4MSG6LtWCT4gux5Bquv
 S^bw,bjj^5^^No One Like the Lord^6R3Zp0J2CMp1CgZEQcfWPa
@@ -577,12 +577,12 @@ S^pw^5^^Grace^41mfBtsAJYZSFmsTueHGis
 S^pw^5^^I Will Wait for You There^11pgvs6OxadOORDKefJCsw
 S^pw^5^^Mystery^15agvGOY5DQgZeWkHAvQDt
 S^pw^5^^True Love^50E4l5SD7DOEIF5JTPTJNF
-S^pw^5^m^Home (Phil Wickham)|Home
+S^pw^5^m^Home (Phil Wickham)|Home^1xpqDu4cZqg1IEPTq2HTs9
 S^pw^5^m^After Your Heart (Phil Wickham)|After Your Heart^7pGwysmSKcDKFdP9W1pdgi
 S^pw^5^^Heaven & Earth|Heaven and Earth^1R9JOWGn6qXbqojPSaRJBm
 S^pw^5^^Safe^681uOYmaA1NQvPFTnAOk51
 S^pw^5^^Cielo^5IJ2yHTqimkInG6lZU78ln
-S^pw^5^^In My Love
+S^pw^5^^In My Love^2BwOyu9KJDhgAZfBZiClZo
 S^pw^5^^This Is the Day^51NZfUU4YNCc2MZ7tVdjyc
 S^pw^5^^Glory^1NEKCQ4GgeuLcCdiaRiRdR
 S^pw^5^^My All in All^12MyV6NyImQCOtSwqgXzHE
@@ -623,7 +623,7 @@ S^ld^5^^Turbulent Skies^42QA59YtaWyuRu3H94SUXY
 S^ld^5^^Let It Be a Hallelujah^5AghoJrCWnWgT9bFhNXjcs
 S^ld^5^^You Lead Me^2aDNgEU3yj4vUnh5ZWq4tD
 S^ld^5^^I Will Be Here^1JSbQp1pfXl7h2LoWGWDN0
-S^ld^5^^Hard Love
+S^ld^5^^Hard Love^4ahfLYf0VLVVvN3sdOyQN2
 S^ld^4^^Peace Be Still^6zvSkAEtFZIJD7kVeo5by4
 S^ld^5^^Come Back Home^5qpEtUsEI1VkG63MNlRrAC
 S^ld^5^^A Place Called Earth^1mCFm5bKabZvwCUAoYMdcN
@@ -672,7 +672,7 @@ S^mcm^5^^God's Got Us|Gods Got Us^5KmQTbZx32wyekcRD0pllw
 S^mcm^5^^Praise You Through It^0vejLtgneNNOwcfT3E7ma0
 S^mcm^5^^Love Made a Way^5B9oems2P80FL7HGYAZOPy
 S^mcm^5^^I Was Made to Glorify Your Name^3OXx9dafJSuGO4OF5SiFLO
-S^mcm^5^^Holy (Maverick City)|Holy
+S^mcm^5^^Holy (Maverick City)|Holy^7yb3aJG4qnzXy6PWkg3Dyt
 S^mcm^5^^No Doubt About It^0cdS4LW174cVUnp93fY0qk
 S^mcm^5^^Child of Love^4B3O6T0FlRJjc2unRdz9U3
 S^mcm^5^^Awesome
@@ -684,15 +684,15 @@ S^bl^5^^I Need a Ghost^0qQZ7uixVxEkXUsfyg5Ipg
 S^bl^5^^Just Like Heaven^64ho5DYwhsWJqapwTd07y0
 S^bl^5^^Honey in the Rock^5OZfeEh1FPgWNfeKT3I10J
 S^bl^5^^Help!|Help^0NYrbgMEKFplv2l4Rzv4hN
-S^bl^5^^Miracle Child
+S^bl^5^^Miracle Child^5v5njFL7J6kb2ncCsgXszl
 S^bl^5^^Love of God^5lwi7XvSzlGsJ6NIGR1qAn
 S^bl^5^^Sevens^2sglTkwKcBpufhmTX2X9YZ
 S^bl^5^^When a Cowboy Prays^5El4el5fJrMq0onm31WEDo
 S^bl^5^^No Idols^2EsmJl4nB2Na7qDkPFGcLN
 S^bl^5^^How Good God Is^4fKoBrwsE44m3oMIzXSqhL
 S^bl^5^^Found
-S^bl^5^^Fall on Us
-S^bl^5^^New Stories
+S^bl^5^^Fall on Us^0s2PZ2phLYvxrRFHlC01Cb
+S^bl^5^^New Stories^5EkVvQu1FUIo4wZIOjnA6k
 S^bl^5^^We Are the Kingdom^0fwoTobE6n5lxdHUiGhzY7
 S^bl^5^^Bless His Name (I've Got That Joy)|Bless His Name
 S^bl^5^^Hands Up to Heaven^5uHzGHdrNZtZssjqb0hRFi
@@ -719,7 +719,7 @@ S^bl,mcm^5^^Fresh Fire^5bhevsurKD75lAPMTJlDAW
 S^bl^5^^You Call Me Friend^2BizgjMhOIqepANrZxslQA
 S^bl,mcm^5^^Better^1lGDCGKIMrRTSQl8fjtn5l
 S^bl^5^^Forever and Ever Amen^1TNnbX5BH2wgwiK0NUCKlX
-S^bl,mcm^5^^Under the Blood
+S^bl,mcm^5^^Under the Blood^6KvUNCZWrD3rg0LQI0l4qa
 S^bl^5^^Blessings Everywhere^7590zGgt9KnnBrAhoLovBw
 S^bl^5^^Abandoned^3Ifta450wQYzJb4AB8vvh1
 S^bl^5^^Courage^7I4gqPZBAYCN2FVnGrUZ79
@@ -750,7 +750,7 @@ S^cw^5^^Anybody Wanna Pray
 S^cw^5^m^All That I Need (CeCe Winans)|All That I Need^3lNPWCQCAKjxDAfbyrFol3
 S^cw^5^^He's Concerned|Hes Concerned^6xBZfALF8URfWeKIFT95ev
 S^cw^5^^You Are Loved^2ouVHuOIZu0g61olXGu6MG
-S^cw^5^m^Let Everything That Has Breath (CeCe Winans)|Let Everything That Has Breath
+S^cw^5^m^Let Everything That Has Breath (CeCe Winans)|Let Everything That Has Breath^7Bb6bNx07hjRRc5mEkiTyk
 S^cw^4^^Waging War^1TKNkFNRWL5YcefJeIkfKz
 S^cw^5^^More^2LdxJmCZtEnNmO0lYUdUgu
 S^cw^5^^Hey Devil!|Hey Devil^al:06gDGuuR48bzseGiJgC5Ri
@@ -762,13 +762,13 @@ S^cw^4^^That's My King|Thats My King^7kfKCB4MvQJCrMy8pQlWiQ
 S^cw^5^^Oh My Soul (Psalm 103)|Oh My Soul^1MU67Dpv5XcjfMkEyFMtSv
 S^cw^5^^No Greater^2tduKkf5bxD1oLfCrIfhSR
 S^cw^5^^More Than This^2kmucvuH6lJzDpvd5QXHWG
-S^cw^5^^We Pray
+S^cw^5^^We Pray^2sy5wBrwnEDlOyYgL8SdTm
 S^cw,ag^5^m^Testimony
 S^cw^5^^Tonight Tonight^4ZyVmtVsAVqt549eVI2h4g
 S^cw^5^^Rest in Me
 S^cw,mcm^5^m^Take Me Back
 S^cw^5^^The River
-S^cw^5^^He Set My Life to Music
+S^cw^5^^He Set My Life to Music^11tcfyPZ0vLxCsn1iiX9uO
 S^cw^5^^Walking Away
 S^ca^5^^Where I Belong^41ZijC6MEs4sApx9iE5b9b
 S^ca^5^^Shekinah^6RDbTYdTYgyEOP0yEeGBCK
@@ -943,7 +943,7 @@ S^ur^5^^Where You Stand^5rmW3mj9nFmdHHgekO3AKx
 S^ur^5^^How Holy^78ikZ3zUNUL6cae4iGPuGG
 S^ur^5^^Pure Thing^6YSB7xVIyixZgMizMtOARO
 S^ur^5^^Living Sacrifice
-S^ur^5^^This Is Your Mercy
+S^ur^5^^This Is Your Mercy^0c1vmevSa5N5ilhlMlN2FZ
 S^ur^5^^We Have the Holy Spirit^5t4UFeqM1hCHlDtphXdeMo
 S^ur^4^^You and You Alone^7p3rTldMTSffWhFG3vk1C4
 S^ur^5^^To the One^7aJeq9pEDHSxOA1xcRlT9u
@@ -993,7 +993,7 @@ S^ca^5^^You Won't Let Go|You Wont Let Go^5QcsUp7WqZqH4gpXPOpIoP
 S^ca^5^^Endless^5Wfbr5WD0qywc4MEoMTwXL
 S^ca^5^^Only Takes a Moment^5QIKjCyj2UCCox6AZyNUMr
 S^ca^5^^Garments^7DDIJXSxaAE1ZFyXzwfcWm
-S^ca^5^^Your Love Is Strong
+S^ca^5^^Your Love Is Strong^44t4dSP8fbgm91YfQXteaw
 S^ca^5^^Born Again^7dhXGtYEZrxzkIsB1kY0Ps
 S^ca^5^^I'm Sorry|Im Sorry^366eNg86WndGRSPiNMS6Ox
 S^ca^5^^Faithful Wounds^5z9lzTzrsZsIQBDECQBoN7
@@ -1004,14 +1004,14 @@ S^ca^5^m^These Are the Days^6xbfTGoT1tiQdSWzOyCAuz
 S^ca^5^^White Knuckled^0PUE9173kEdolFqY0BTn1G
 S^ca^4^^Only Jesus for My Pain^5bHxlhwBh0ZqUnp5VccIgy
 S^ca^3^p^Outsing the Angels^al:3ZivZ6HyBnKTlVe5Nnk61k
-S^ca^5^^Prodigal God
+S^ca^5^^Prodigal God^6BpJz7ez5WYNqJQiUYsh1r
 S^ca^5^^Blessed Be^6yzekVFsqBx5uQkazo3mmT
-S^ca^5^^Here Right Now
-S^ca^5^^All Saints
+S^ca^5^^Here Right Now^78ZmmvLq4pNkIEMrN23jS6
+S^ca^5^^All Saints^4KBTcjjGWwGJGoWqDsabgK
 S^ca^5^^Hallelujah God Is Near^1pm8Pe7mChGHGCqb9JgIdT
 S^ca^5^^My Closest Friend^4SwVREBH03tvw3ASSApl1X
-S^ca^5^^Nothing but Amazed
-S^ca^5^^Faith of a Child
+S^ca^5^^Nothing but Amazed^3G7eqrKxWyeMXT70pbUEVN
+S^ca^5^^Faith of a Child^7LbIGTKr7w5PRoZWLSdWKa
 S^ca^3^^Christ Be Magnified^5fmJIJWqt257i1C70BipY0
 W^art:mr^Name a Matt Redman album^10,000 Reasons and Your Grace Finds Me were both recorded live in Atlanta.^10,000 Reasons~1;The Heart of Worship|Heart of Worship~2;Your Grace Finds Me~2;Facedown~3;Beautiful News~3;Unbroken Praise~3;Glory Song~3;Let There Be Wonder~3;Lamb of God~3;Blessed Be Your Name: The Songs of Matt Redman|Blessed Be Your Name~3;Intimacy~4;Where Angels Fear to Tread~4;Sing Like Never Before~4;Coming Back to the Heart~4
 W^art:seu^Name an SEU Worship album or EP^SEU Worship's 2025 releases include A Forgiving God and the EP Songs We've Been Meaning to Release.^What a God~2;A Forgiving God~2;Move of God~2;Songs We've Been Meaning to Release~3;SEU Worship Song Sessions|Song Sessions~4;From the Vanguard Room~5
@@ -1027,7 +1027,7 @@ S^bjj,bw^3^^Simple^6OG5TBCmuTOuWCzSGsETrE
 S^bjj^3^^Here Is Love^6yOw9k6yTTzQrkAuwZk9RO
 S^bjj,bw^4^^The Great Beyond^0Oo7srQNAnA6RsPPBMTu7m
 S^bjj,bw^4^^Isn't He Beautiful|Isnt He Beautiful^15h37QkTcfXJ3LDeNY92zF
-S^bjj,bw^4^^I Still Believe
+S^bjj,bw^4^^I Still Believe^5qql5YK0FfXmWdHj86vjXA
 S^bjj,bw^4^^For the Cross^1586dqEfkpAzcQyE4itZP7
 S^bjj,bw^4^^Chasing You^6BUlcepLutIpbjMrxtrvVd
 S^bjj,bw^4^p^Praise Is a Highway^3QdFLmCe9vwKSwCEhUP7hd
@@ -1051,7 +1051,7 @@ S^bjj^5^^After All These Years^1jbKVkMxirAzMh7eHKxb3v
 W^art:bjj^Name a song Brian or Jenn Johnson co-wrote^Brian Johnson co-wrote CCLI Top 100 songs including “Love Came Down”, “No Longer Slaves”, “Forever” and “One Thing Remains”.^Goodness of God~1;No Longer Slaves~1;Holy Forever~1;Living Hope~2;One Thing Remains (Your Love Never Fails)|One Thing Remains~2;Love Came Down~3;Forever~3;Have It All~3;We Will Not Be Shaken~3;You're Gonna Be OK|Youre Gonna Be OK~3
 W^art:bjj^Name a Brian & Jenn Johnson album^After All These Years (2017) was the couple's first album of new songs since We Believe in 2006.^After All These Years~1;We Believe~3;Undone~4;Come Up Here~4;We Must Respond~4
 
-S^ew,th^3^p^Dancing
+S^ew,th^3^p^Dancing^3hTDlpx98j8BO7PFBCSZhE
 S^ew^3^^Jehovah^4moUecMb5PN5kDTQANggc3
 S^ew^3^^There Is a Cloud^2sn2gK89nnjXgJ0iLO4Gps
 S^ew,bl^4^^Make a Way^6zWWw5C05h7blvMcdel3uW
@@ -1075,7 +1075,7 @@ S^mcm,ur^2^^Move Your Heart^2LwhrCJxsqVn68V8CVzuCu
 S^mcm,ur^2^p^I Thank God^3IBHk8pwBYyzlKYGVmoWQt
 S^mcm,ur^4^^Come and Behold^6WRT72VjCLXLo1yoV7cdnP
 S^mcm,ur^4^^Your Blood Is Strong Enough^0YEyvBltpmeSUbVdM2DYg0
-S^mcm,ur^5^^Everything Is Yours
+S^mcm,ur^5^^Everything Is Yours^41cVUItAswKpR6zv9jXP5X
 S^mcm,ur^5^^I Want to See You^5EUVkRSW2PyEhjeDA9DRC7
 
 S^ncw^5^^139|One Three Nine^3DbsPJdjd2I30MAVkvhIBK
@@ -1149,7 +1149,7 @@ S^mcm^5^^You Keep on Getting Better^5tHcNfY3pi8vMrY5NuCxW8
 S^mcm^4^^Most Beautiful / So in Love^55NorxshK92kncpfbJmqev
 S^mcm,ur^5^m^History^6yV9DXcd8dcysE5WWtUmF1
 S^mcm,ur^4^^You Hold It All Together^67ZEoQ8MAOuphL3DUSlsCS
-S^mcm,ur^5^^Take It All Away
+S^mcm,ur^5^^Take It All Away^5nrWVwXMH4ZJd9D7ASVIkN
 S^mcm^5^^God of Israel^3thSPfmMiVSuRuYxf1svhj
 S^mcm^5^^The Blood Is Still the Blood^4W4F7oBnGoSBGXQYpnQDGc
 S^mcm^5^^Ruins^77YAmGALHppiNzXeQ9DUdJ
@@ -1168,9 +1168,9 @@ S^mcm^5^^It's Ok^29abeXKMIM9YSooo0ncgPr
 S^mcm,bl^5^^The One You Love^6BnHuqER7ETLtTWMy4017Q
 S^mcm^5^^I Am^1WLPO5Xo7lLt5UAzNZJBZB
 S^mcm^5^^Hold Tight^5dovyGSRpHwz5YRJCOktO7
-S^mcm^5^^Conclusions
+S^mcm^5^^Conclusions^14Gw4sCLw2ML3le2yBjYlB
 S^mcm^5^^I Found You^0L8gnCJngwQuhXcr8IwmuT
-S^mcm^5^^Can't Nobody
+S^mcm^5^^Can't Nobody^2VLXdIm5sJgDdRvfh2QrRe
 S^mcm^5^^Crazy Love^0lKT4K2Eh7Q3HNG728giSG
 S^mcm^5^^Good News^5efXSu72m8RiRsXgvmtpY4
 S^mcm^5^^YET^4vH0rypLr1NgyymAXehhgG
@@ -1182,7 +1182,7 @@ S^mcm^5^^Broken Melodies^1yNir8J5tLRWTXpaRjvTts
 S^mcm^5^^Costly^7qnNJLkb3s3yirk59Eah0x
 S^mcm^5^^Nothing Is Better^1kaVYaHslrL1A2QN4lHOI3
 S^mcm^5^^Shammah^3NJTZnTPQxYPUnAL63AC5r
-S^mcm^5^^Waves
+S^mcm^5^^Waves^03tZ99Embf8GgILiFaMGfg
 S^mcm^5^^Can't Take My Worship^6XHtTzc2ksSz2T0wfMSaGf
 S^mcm^5^^Stand Still^0Wa2ws6YA9IWWLPbyF1jRF
 S^mcm^4^^Nobody But Jesus^4JO7mg5nPtZSQF6P3tE42G
@@ -1192,9 +1192,9 @@ S^mcm^5^^I Am Loved^03xTeBuhEijciYEbTfR9Qf
 S^mcm^5^^Nothing Left to Prove^3BoGNV3vmAn6wzdsinNeSn
 S^mcm^5^^High Praise^7GxBNeX6foHMXfbg2TEidY
 S^mcm^5^^Rumors^1oVGRVc7v8koE5f09U8Zg3
-S^mcm^5^^I Love to Sing About It
+S^mcm^5^^I Love to Sing About It^4dBAJfnDRI7yYboX9SNmn5
 S^mcm^5^^Grave Clothes^30XMJUepd20Z88ywI7AhIy
-S^mcm^5^^Promised Land
+S^mcm^5^^Promised Land^1G46adsWquxuJi7l2sRYzU
 S^mcm^5^^Love Sick^1B1yGFrA963wA9ErEyAMz9
 S^mcm^5^^Let Me Remind You^23fy3jpfhyLZAAv9MTX2A9
 S^mcm^5^^Questions^1ZEaMn36IKUNFAaXPMYww8
@@ -1208,17 +1208,17 @@ S^er^2^p^Takeover|Take Over^3aTsaPldjVE3qktWAQNx15
 S^er^5^p^Takeover Pt. 2|Takeover Part 2|Takeover Pt 2^7n6u3izCtugtuPp03SW9oi
 S^er,seu^3^^Welcome Home^2M2COOY7g4tDKwlwjhvGUB
 S^seu^3^^Wild Rushing Wind^2TueOudhlhA8dk5XtgWgGf
-S^seu^4^^Bless the Blood
+S^seu^4^^Bless the Blood^3ajJYQ4Z85ORyZ71OxcVqw
 S^seu^4^^The Cost Is a Joy|Cost Is a Joy^3wXXMYFVKqUEdv80l181qf
 S^seu^4^^Glory Arise^3cdUWBYEYJakyDOBN7707K
 S^seu^4^^Keep Me Right Here^7zMzB31hN0mvUhACeSeSey
 S^seu^4^^Higher Than Mine^1cloJnP4gDul2IiDqCwGNh
 S^seu^5^^Oil and Offering|Oil & Offering^6SaRqDvBmbBeXu0xi6CzLR
 S^seu^5^^Motives^5ebfJWvs4zsrhhN3rPyAOx
-S^seu^5^^Who Is Like the Lord
+S^seu^5^^Who Is Like the Lord^3PpjVCaeRU1B60TMgMWJrw
 S^seu^5^m^Send Me^4YDyGR8kk7B27nBQJkxw01
 S^seu^5^^Holy Spirit / The Dove|The Dove^1m5XfRNxZGmLwmtoVYRrcI
-S^seu^5^^Just Like Jesus
+S^seu^5^^Just Like Jesus^6J6BC3K3vdVXmrc6SPmna5
 S^er^5^^Casa del Padre^0IND0VXcHZqg55wFrl35pj
 S^er^5^^I Still Believe It^2GezO6l1yJcoepOejZE8Ib
 S^er^4^^Over & Over|Over and Over^6HELlDKNqQVSD2aCUs1xgp
@@ -1273,7 +1273,7 @@ S^th^5^^Tears^al:5Ux7nchzxdGHPkr10dk6AP
 S^th^5^^Vow My Love^0HS1BXJT2wLFxT4jmR62P3
 S^th^5^^The Lord Is Here^al:5QrP58DRf8eY6EbwlAfD53
 S^th^5^^Intercession^al:5QrP58DRf8eY6EbwlAfD53
-S^th^5^^Just One More Time
+S^th^5^^Just One More Time^5ha64yRgBegPieq0snuiLO
 S^th^5^^Your Presence^7zRz2l7L16fIAVJjTw1bTW
 S^th^5^^You Mean Everything^61dbNmDqT5oXzFs6VAIUSk
 S^th^4^m^Fire in My Bones (Tiffany Hudson)|Fire in My Bones^61vNrustykicatMErzO7DF
@@ -1314,10 +1314,12 @@ S^taya^5^m^Mercy (TAYA)|Mercy^1vVlThG25BYYt2CFhEV9bB
 S^taya^5^^Carry Me Home^3AU755B8DAHklgfhTM58V5
 S^taya^5^^Narrow Road^29pXiQg6lZoTvBbg0DobiH
 S^taya^5^^Sorry to Grieve You God^3hmNkzVb4aHOLmHLe8VjM3
+S^taya^5^^Heart & Flesh|Heart and Flesh^36whO19SERR66QyW8Lt0YW
+S^taya^5^^The Lord's Prayer (It's Yours)|The Lords Prayer|The Lord's Prayer|It's Yours^35oVIBPpkHEWsz3Q88NBAe
 S^hyf^5^^Brighter^0fZCMmqKX6dweYSvKSLCEV
 S^hyf^5^^Lifeline^38EaCjdFSkNqxmEaEsuya1
 S^hyf^5^m^Close (Young & Free)|Close^20E0ULr0WwzB92zFfsUYic
-S^hyf^5^^Love Goes On
+S^hyf^5^^Love Goes On^3idiqdayhd48s5d0J6kX6r
 S^hyf^5^^End of Days^5Q2FihkEXbvqSzlpqfbP1p
 S^hyf^5^^In Sync^4LRHlRwyLQdQEvG5TE8YOq
 S^hyf^5^m^Embers (Young & Free)|Embers^33sdFOUWDxrIttzuCxKDk5
@@ -1359,19 +1361,19 @@ S^msc^5^^Comfort^36Ru7U9AKjnbNjtZGdhOYY
 S^msc^5^^New Heart^0lu3rjJhq6eywt1dvnVRyF
 S^ncw^5^^I'm Held by Your Love|Im Held by Your Love|Held by Your Love
 S^seu^4^^Heart Cry^7KMdmF2AJ1CTP1Cek4YuV1
-S^seu^5^^All In
+S^seu^5^^All In^5GzL1B9UV2Hj46Go8mP4Dr
 S^seu^4^p^Tell All My Friends^62MIHu4fsPCbWemYyt42Ds
-S^seu^5^p^Praise You Again
-S^seu^5^^Deep Dive
-S^seu^5^^New Thing
-S^seu^5^p^Won't Stop Singing|Wont Stop Singing
+S^seu^5^p^Praise You Again^68z651PM4jOBnHT9hR0lB3
+S^seu^5^^Deep Dive^2h2D9VCqVCqT8ob4JssBPL
+S^seu^5^^New Thing^2Ugitkiw5VbTNnSjnjR45V
+S^seu^5^p^Won't Stop Singing|Wont Stop Singing^7Ck9BhhrHDQ4IpHijP4MpZ
 S^seu^5^^Pour It Out^4rxCdM905bRY90vGSC56QM
-S^seu^5^^All That Matters
-S^seu^5^^I Want You
-S^seu^5^^No One
-S^seu^5^^I Wanna Know|I Want to Know
+S^seu^5^^All That Matters^6LibMm6w0IstAkSPiab0RO
+S^seu^5^^I Want You^2K41R9ytRcvIhl04lOkJXp
+S^seu^5^^No One^5MB4EJyhck9JtsLNt2Jpkj
+S^seu^5^^I Wanna Know|I Want to Know^0Lko76Ewofz72SnSEAqTMB
 S^seu^4^^Need You^2uK8e3z54YIp9RK28twkkw
-S^seu,ak^5^^rlly ❤️ you|Really Love You|rlly love you
+S^seu,ak^5^^rlly ❤️ you|Really Love You|rlly love you^269ycjyaeameIr6FiU7o91
 S^ag^4^^On Time God^19uOYXeo7yc1HVMwDK3FWv
 S^ur,ag^4^^You Saved Me^0jdiV3mGftiKLzHjEKC1oo
 S^ag^5^^Why I Do What I Do
@@ -1389,13 +1391,13 @@ S^ag^5^^Snowin It's Been Snowin|Snowin Its Been Snowin|Snowing It's Been Snowing
 S^ag^5^^Sincere^al:21Uh4WXwyUosULfM1gqI5L
 S^ag,ak^5^^Highs and Lows|Highs & Lows^5tN0JmRfm4P26cskdPi0PC
 S^cc^4^^Our God Reigns (Over All the Earth)|Our God Reigns^6AZ5rlcvoh3VHG7A6dgUuB
-S^cc^5^^Simple Kingdom
-S^cc^5^^Taste and See
+S^cc^5^^Simple Kingdom^3uAIrPEaufw09cylz1Bw2O
+S^cc^5^^Taste and See^2i8My4ls964mnCp9lEgbuJ
 S^cc^5^^No Other Name Gets the Glory
 S^cc^5^^Made a Way
 S^cc^5^m^Close to You (Cody Carnes)|Close to You
-S^cc^5^m^Shine (Cody Carnes)|Shine
-S^cc^5^m^I Belong to You (Cody Carnes)|I Belong to You
+S^cc^5^m^Shine (Cody Carnes)|Shine^2XMt0tWuNB1kY5iE5YfyRN
+S^cc^5^m^I Belong to You (Cody Carnes)|I Belong to You^39i9yFO6kxJdrHE7rff7iU
 S^cw^5^m^King of Kings (He's a Wonder)|Hes a Wonder^3dXC6jrNcLe7Cjq1QJt6sA
 S^cw^5^^It Wasn't Easy|It Wasnt Easy^2ZxY2iNJs1rPWw1PrzHmKy
 S^cw^5^^Love of My Heart^
@@ -1411,10 +1413,10 @@ S^cw^5^^Thirst for You^616Gk8gc7edgxJOLRUZaSg
 S^cw^5^^We Welcome You (Holy Father)|We Welcome You^5ZbYTCik99Yqk2CZRI6Xqk
 S^cw^5^m^Forever^5xna0Xt2tYPum7OMvofKcl
 S^cw^5^^Thy Will Be Done^0ZZTSAH5ks2eRKhe5l1yTj
-S^cw^5^m^Worthy^
+S^cw^5^m^Worthy^2MnmmBeU0o1Xq56x4SuCJc
 S^cw^5^^It Ain't Over|It Aint Over^0pKaWHVA5n0bzOmc3jQOFe
 S^cw^5^^The Test of Time|Test of Time^0oumth7mohntHoMVEzwNiU
-S^cw^5^^I'll Live for You|Ill Live for You^
+S^cw^5^^I'll Live for You|Ill Live for You^3IighyKzuQj2BS6JKjAczl
 S^cw^5^^Bless His Holy Name^4DVfAjlA3pAHPjv0DLVk2J
 S^cw^5^^Oh Holy Place^23F7BCO12ZD5QcAaLkEuIP
 S^cw^5^m^You're the One|Youre the One^2tONY3nhewmWTmVcvZ6HnM
@@ -1501,6 +1503,8 @@ W@2026-12-19^hymn^Name a hymn by Thomas Kelly^Thomas Kelly, son of an Irish judg
 W@2026-12-20^hymn^Name a hymn by Elisha A. Hoffman^Elisha A. Hoffman, a Pennsylvania pastor ordained in 1868, wrote more than 2,000 gospel songs and edited about fifty songbooks.^Glory to His Name|Down at the Cross~1;Leaning on the Everlasting Arms|What a Fellowship~1;Are You Washed in the Blood?|Are You Washed in the Blood|Have You Been to Jesus~2;I Must Tell Jesus~2;Is Your All on the Altar?|Is Your All on the Altar|Have Thy Affections Been Nailed to the Cross~3;What a Wonderful Saviour!|What a Wonderful Savior|Christ Has for Sin Atonement Made~3;Is Thy Heart Right with God?|Is Thy Heart Right with God~5;When I See the Blood|Christ, Our Redeemer, Died on the Cross~5;God's Abiding Peace|God's Abiding Peace Is in My Soul Today~5;Christian, Gird the Armor On|Christian, Gird the Armour On~6;Lord, I Am Fondly, Earnestly Longing~6
 W@2026-12-21^hymn^Name a hymn by William Walsham How^William Walsham How wrote “For All the Saints” in 1864 and became the first Bishop of Wakefield in 1888.^For All the Saints|For All the Saints Who from Their Labours Rest|For All the Saints Who from Their Labors Rest~1;O Word of God Incarnate~2;We Give Thee But Thine Own~2;O Jesus, Thou Art Standing~3;It Is a Thing Most Wonderful~3;Who Is This So Weak and Helpless~4;Summer Suns Are Glowing~4;Soldiers of the Cross, Arise|Soldiers of the Cross Arise~5;Jesus, Name of Wondrous Love|Jesus! Name of Wondrous Love~5;This Day at Thy Creating Word~5;Lord, Thy Children Guide and Keep~6;Behold a Little Child~6;On Wings of Living Light~6;O One with God the Father~6;Thou Art the Christ, O Lord~6;The Year Is Swiftly Waning~6
 W@2026-12-22^hymn^Name a hymn by Johnson Oatman Jr.^Johnson Oatman Jr., a New Jersey businessman and lay preacher, wrote more than 3,000 gospel song texts.^Count Your Blessings~1;Higher Ground~2;No, Not One|No Not One~2;The Last Mile of the Way|Last Mile of the Way~3;Holy, Holy, Is What the Angels Sing|Holy Holy Is What the Angels Sing~4;He Included Me~4;Lift Him Up~4;Come, Soul, and Find Thy Rest|Come Soul and Find Thy Rest~5;Deeper Yet~5;When Our Ships Come Sailing Home~5;Christ Will Me His Aid Afford~5;I Am Walking with My Saviour|I Am Walking with My Savior~6;Only Once You Pass This Way~6;Almost Home~6;The Blood Upon the Door~6;Take Off the Old Coat~6
+W@2026-12-22^hymn^Name a hymn by Cecil Frances Alexander^Cecil Frances Alexander wrote “All Things Bright and Beautiful” and “Once in Royal David's City” for her Hymns for Little Children (1848).^All Things Bright and Beautiful|Each Little Flower That Opens~1;Once in Royal David's City|Once in Royal Davids City~1;There Is a Green Hill Far Away|There Is a Green Hill~2;Jesus Calls Us|Jesus Calls Us, O'er the Tumult|Jesus Calls Us Oer the Tumult~3;I Bind Unto Myself Today|Saint Patrick's Breastplate|St Patrick's Breastplate~3;He Is Risen, He Is Risen|He Is Risen He Is Risen~4;The Golden Gates Are Lifted Up~4;Saw You Never, in the Twilight|Saw You Never in the Twilight~5;The Roseate Hues of Early Dawn~5;Spirit of God, That Moved of Old|Spirit of God That Moved of Old~5;Do No Sinful Action~5;Every Morning the Red Sun~6;Souls in Heathen Darkness Lying~6;His Are the Thousand Sparkling Rills~6;Forgive Them, O My Father|Forgive Them O My Father~6;He Is Coming, He Is Coming|He Is Coming He Is Coming~6
+W@2026-12-23^hymn^Name a hymn by Eliza E. Hewitt^Eliza E. Hewitt, a Philadelphia schoolteacher, began writing hymns after a spinal illness kept her housebound for years.^When We All Get to Heaven~1;There Is Sunshine in My Soul Today|Sunshine in My Soul|Sunshine in the Soul~1;More About Jesus~2;Will There Be Any Stars|Will There Be Any Stars in My Crown~3;Stepping in the Light~3;Give Me Thy Heart~4;For Christ and the Church~4;Beautiful Words of Jesus~5;Not One Forgotten~5;The Very Same Jesus~5;Fear Not, I Am With Thee|Fear Not I Am With Thee~6;He Is Knocking|He Is Knocking, Softly Knocking~6;Hark, 'Tis the Master|Hark Tis the Master~6;Come While God Is Calling~6;Onward, Ye Soldiers of Jesus|Onward Ye Soldiers of Jesus~6
 
 // ===== OLD TESTAMENT =====
 B^Genesis^Name a person in Genesis^Methuselah lived 969 years, the longest lifespan recorded in the Bible (Genesis 5:27).^Adam~1~Genesis 2:7;Eve~1~Genesis 3:20;Noah~1~Genesis 6:8;Abraham|Abram~1~Genesis 12:1;Joseph~1~Genesis 37:3;Isaac~2~Genesis 21:3;Jacob|Israel~2~Genesis 25:26;Sarah|Sarai~2~Genesis 17:15;Cain~2~Genesis 4:1;Abel~2~Genesis 4:2;Esau~3~Genesis 25:25;Rebekah|Rebecca~3~Genesis 24:15;Rachel~3~Genesis 29:6;Leah~3~Genesis 29:16;Lot~3~Genesis 11:27;Ishmael~3~Genesis 16:11;Methuselah~3~Genesis 5:27;Hagar~4~Genesis 16:1;Enoch~4~Genesis 5:24;Laban~4~Genesis 24:29;Judah~4~Genesis 29:35;Benjamin~4~Genesis 35:18;Reuben~4~Genesis 29:32;Seth~4~Genesis 4:25;Melchizedek~4~Genesis 14:18;Potiphar~4~Genesis 39:1;Ephraim~4~Genesis 41:52;Manasseh~4~Genesis 41:51;Tamar~5~Genesis 38:6;Dinah~5~Genesis 30:21;Shem~5~Genesis 6:10;Ham~5~Genesis 6:10;Japheth~5~Genesis 6:10;Lamech~5~Genesis 4:19;Nimrod~5~Genesis 10:8;Abimelech~5~Genesis 20:2;Terah~5~Genesis 11:26;Simeon~5~Genesis 29:33;Levi~5~Genesis 29:34;Dan~5~Genesis 30:6;Eliezer~5~Genesis 15:2;Keturah~6~Genesis 25:1;Zilpah~6~Genesis 29:24;Bilhah~6~Genesis 29:29;Asenath~6~Genesis 41:45;Enosh~6~Genesis 4:26;Jared~6~Genesis 5:18;Kenan~6~Genesis 5:9;Mahalalel~6~Genesis 5:12;Nahor~6~Genesis 11:26;Bethuel~6~Genesis 22:22;Er~6~Genesis 38:3;Onan~6~Genesis 38:4;Perez~6~Genesis 38:29;Tubal-cain|Tubal cain~6~Genesis 4:22;Jubal~6~Genesis 4:21;Issachar~6~Genesis 30:18;Zebulun~6~Genesis 30:20;Naphtali~6~Genesis 30:8;Gad~6~Genesis 30:11;Asher~6~Genesis 30:13
@@ -1720,6 +1724,8 @@ B@2026-12-17^Zephaniah^Name a place in Zephaniah^Zephaniah was a great-great-gra
 B@2026-12-18^Joel^Name a place in Joel^Joel saw “multitudes, multitudes in the valley of decision”, for the day of the LORD is near (Joel 3:14).^Zion|Mount Zion~1~Joel 2:1;Jerusalem~1~Joel 2:32;Judah~1~Joel 3:1;Israel~2~Joel 2:27;Egypt~2~Joel 3:19;Tyre~3~Joel 3:4;Zidon|Sidon~3~Joel 3:4;Edom~3~Joel 3:19;Valley of Jehoshaphat|Jehoshaphat~4~Joel 3:2;Palestine|Philistia~4~Joel 3:4;Valley of decision~4~Joel 3:14;Valley of Shittim|Shittim~5~Joel 3:18
 B@2026-12-19^Song of Songs^Name a place in the Song of Songs^The bride said she was black but comely, as the tents of Kedar and the curtains of Solomon (Song of Songs 1:5).^Jerusalem~1~Song of Songs 1:5;Lebanon~2~Song of Songs 4:8;Sharon~2~Song of Songs 2:1;Zion~3~Song of Songs 3:11;Gilead|Mount Gilead~3~Song of Songs 4:1;Carmel~3~Song of Songs 7:5;Damascus~3~Song of Songs 7:4;Kedar~4~Song of Songs 1:5;En-gedi|Engedi~4~Song of Songs 1:14;Hermon~4~Song of Songs 4:8;Tirzah~5~Song of Songs 6:4;Heshbon~5~Song of Songs 7:4;Amana~6~Song of Songs 4:8;Shenir|Senir~6~Song of Songs 4:8;Bath-rabbim|Bathrabbim~6~Song of Songs 7:4;Baal-hamon|Baalhamon~6~Song of Songs 8:11;Bether~6~Song of Songs 2:17
 B@2026-12-20^Amos^Name a place in Amos^Amos was among the herdmen of Tekoa when he saw his words concerning Israel, two years before the earthquake (Amos 1:1).^Jerusalem~1~Amos 1:2;Egypt~1~Amos 2:10;Zion~2~Amos 1:2;Damascus~2~Amos 1:3;Moab~2~Amos 2:1;Edom~2~Amos 1:11;Bethel|Beth-el~2~Amos 3:14;Samaria~2~Amos 3:9;Gaza~3~Amos 1:6;Tyre|Tyrus~3~Amos 1:9;Carmel~3~Amos 1:2;Gilgal~3~Amos 4:4;Beersheba|Beer-sheba~3~Amos 5:5;Tekoa~3~Amos 1:1;Gilead~3~Amos 1:3;Ashdod~4~Amos 1:8;Ekron~4~Amos 1:8;Bashan~4~Amos 4:1;Hamath~5~Amos 6:2;Caphtor~6~Amos 9:7
+B@2026-12-22^Revelation^Name an animal or creature in Revelation^John saw a Lamb as it had been slain, having seven horns and seven eyes (Revelation 5:6).^Lamb~1~Revelation 5:6;Lion~1~Revelation 5:5;Horse|White horse|Horses~1~Revelation 6:2;Dragon|Great red dragon~2~Revelation 12:3;Beast|Beast from the sea~2~Revelation 13:1;Serpent|Old serpent~2~Revelation 12:9;Eagle|Flying eagle~2~Revelation 4:7;Calf~3~Revelation 4:7;Locust|Locusts~3~Revelation 9:3;Scorpion|Scorpions~3~Revelation 9:3;Leopard~3~Revelation 13:2;Birds|Fowls|Bird|Fowl~3~Revelation 19:17;Bear~4~Revelation 13:2;Frogs|Frog~4~Revelation 16:13;Dogs|Dog~4~Revelation 22:15;Sheep~5~Revelation 18:13
+B@2026-12-23^Psalms^Name an animal mentioned in the Psalms^The psalmist pants after God as the hart pants after the water brooks (Psalms 42:1).^Sheep~1~Psalms 100:3;Lion~1~Psalms 22:13;Dove~1~Psalms 55:6;Hart|Deer~1~Psalms 42:1;Eagle~2~Psalms 103:5;Sparrow~2~Psalms 84:3;Cattle~2~Psalms 50:10;Horse~2~Psalms 32:9;Serpent|Snake~2~Psalms 58:4;Dog|Dogs~3~Psalms 22:16;Bull|Bulls|Bulls of Bashan~3~Psalms 22:12;Swallow~3~Psalms 84:3;Raven|Ravens|Young ravens~3~Psalms 147:9;Mule~3~Psalms 32:9;Frog|Frogs~4~Psalms 105:30;Locust|Locusts~4~Psalms 105:34;Quail|Quails~4~Psalms 105:40;Worm~4~Psalms 22:6;Owl~5~Psalms 102:6;Pelican~5~Psalms 102:6;Stork~5~Psalms 104:17;Wild goat|Wild goats~5~Psalms 104:18;Cony|Conies|Rock badger~6~Psalms 104:18;Leviathan~5~Psalms 104:26;Adder~5~Psalms 58:4;Unicorn|Unicorns|Wild ox~6~Psalms 22:21;Moth~6~Psalms 39:11;Snail~6~Psalms 58:8
 
 // ===== BIBLE CHARACTERS =====
 C^Jesus^Name a miracle of Jesus^John says that if everything Jesus did were written down, the world could not hold the books (John 21:25).^Water into wine|Turning water into wine~1~John 2:1–11~His first sign, at a wedding in Cana;Feeding the 5,000|Feeding the 5000|5000|Feeding the five thousand|Five loaves and two fish|Loaves and fishes~1~John 6:1–14~The only miracle besides the resurrection told in all four Gospels;Walking on water~1~Matthew 14:25~Peter briefly walked on the water to him too;Raising Lazarus~1~John 11:43–44~Lazarus had been dead four days;Calming the storm~1~Mark 4:39~He had been asleep on a cushion in the stern;Healing the blind|Blind man~1~John 9:1–7~He sent the man born blind to wash in the Pool of Siloam;Healing ten lepers|Ten lepers~2~Luke 17:11–19~Only one came back to thank him, and he was a Samaritan;Healing the paralytic~2~Mark 2:3–12~Four friends lowered the man through the roof;Raising Jairus's daughter~2~Mark 5:41–42~He said “Talitha koum” — little girl, get up;Woman with the issue of blood~2~Mark 5:25–34~She had been bleeding for twelve years;Legion|Demons sent into pigs~2~Mark 5:1–20~The demons were sent into a herd of about 2,000 pigs;Healing the centurion's servant~2~Matthew 8:5–13~Jesus said he had not found such great faith in Israel;Miraculous catch of fish|Catch of fish~2~Luke 5:4–7~The nets began to break and Peter fell at his knees;Healing blind Bartimaeus~2~Mark 10:46–52~Bartimaeus threw off his cloak and came to Jesus;The Resurrection~2~Matthew 28:5–6~He rose on the third day, just as he said;Feeding the 4,000|Feeding the 4000|4000|Seven loaves and a few fish~3~Mark 8:1–9~Seven loaves fed the crowd, with seven basketfuls left;Coin in the fish's mouth~3~Matthew 17:27~The coin paid the temple tax for Jesus and Peter;Raising the widow's son at Nain~3~Luke 7:11–15~Jesus touched the coffin and stopped the funeral;Healing Malchus's ear~3~Luke 22:50–51~His last healing before the cross;Cursing the fig tree~3~Mark 11:12–14~By the next morning it had withered from the roots;Healing Peter's mother-in-law~3~Mark 1:30–31~The fever left her and she began to serve them;Healing the man at the pool of Bethesda~3~John 5:1–9~The man had been ill for 38 years;Healing the man with the withered hand~3~Mark 3:1–5~He healed it on the Sabbath, in a synagogue;Healing the deaf and mute man~4~Mark 7:32–35~Jesus said “Ephphatha” — be opened;Healing the official's son~4~John 4:46–54~He healed the boy at a distance, with a word spoken in Cana;Healing the woman bent over~4~Luke 13:10–13~She had been bent over for eighteen years;Syrophoenician woman's daughter~4~Mark 7:25–30~“Even the dogs eat the children's crumbs,” she answered;Healing the boy with seizures~4~Mark 9:17–27~His father cried, “I believe, help my unbelief”;Healing the man with dropsy~5~Luke 14:1–4~He healed the man on the Sabbath at a Pharisee's house
@@ -1812,5 +1818,7 @@ C@2026-12-19^Paul^Name an animal in Paul's story^On Malta Paul shook a viper off
 C@2026-12-20^Elijah^Name an animal in Elijah's story^God sent ravens with bread and flesh to Elijah morning and evening by the brook Cherith (1 Kings 17:6).^Raven|Ravens~1~1 Kings 17:4~God commanded the ravens to feed Elijah by the brook Cherith;Bullock|Bull|Bullocks~1~1 Kings 18:23~Elijah and Baal's prophets each prepared a bullock on Mount Carmel;Horse|Horses~2~2 Kings 2:11~Horses of fire parted Elijah and Elisha before the whirlwind;Dog|Dogs~3~1 Kings 21:19~Elijah told Ahab that dogs would lick his blood;Ox|Oxen~3~1 Kings 19:19~Elijah found Elisha ploughing with twelve yoke of oxen;Mule|Mules~5~1 Kings 18:5~Ahab searched for grass to keep the horses and mules alive;Fowl|Fowls|Bird|Birds~5~1 Kings 21:24~Elijah said the fowls of the air would eat Ahab's dead;Beast|Beasts|Cattle~6~1 Kings 18:5~In the drought Ahab feared losing all the beasts
 C@2026-12-21^David^Name a food or drink in David's story^Abigail met David with two hundred loaves, wine, raisins and two hundred cakes of figs (1 Samuel 25:18).^Bread|Loaves~1~1 Samuel 17:17~Jesse sent David to the camp with ten loaves;Water~1~2 Samuel 23:15~David longed for water from the well of Bethlehem;Wine~2~1 Samuel 25:18~Abigail brought David two bottles of wine;Cheese|Cheeses~3~1 Samuel 17:18~David carried ten cheeses to his brothers' captain;Parched corn|Corn|Grain~3~1 Samuel 17:17~Jesse sent parched corn with David to his brothers;Shewbread|Showbread|Hallowed bread~3~1 Samuel 21:6~The priest at Nob gave David the hallowed shewbread;Raisins~3~1 Samuel 25:18~Abigail brought David a hundred clusters of raisins;Figs|Cakes of figs~3~1 Samuel 25:18~Abigail brought David two hundred cakes of figs;Flesh|Meat~4~2 Samuel 6:19~David gave everyone a good piece of flesh when the ark arrived;Honey~4~2 Samuel 17:29~Friends brought honey to David's weary people at Mahanaim;Summer fruits|Fruit~5~2 Samuel 16:1~Ziba met David with a hundred summer fruits;Butter~5~2 Samuel 17:29~Butter was brought to David in the wilderness;Lentils|Lentiles~5~2 Samuel 17:28~Lentils were brought to David at Mahanaim;Beans~5~2 Samuel 17:28~Beans were brought to David at Mahanaim;Wheat~5~2 Samuel 17:28~Wheat was brought to David at Mahanaim;Barley~5~2 Samuel 17:28~Barley was brought to David at Mahanaim;Flour~5~2 Samuel 17:28~Flour was brought to David at Mahanaim;Sheep|Mutton~6~1 Samuel 25:18~Abigail brought five sheep ready dressed
 C@2026-12-22^Esther^Name an official or servant of King Ahasuerus in Esther's story^Ahasuerus promoted Haman the Agagite and set his seat above all the princes (Esther 3:1).^Haman~1~Esther 3:1~Ahasuerus promoted Haman above all the princes;Hegai~3~Esther 2:8~Esther was brought to the custody of Hegai, keeper of the women;Bigthan|Bigthana~4~Esther 2:21~Mordecai exposed Bigthan's plot against the king;Teresh~4~Esther 2:21~Teresh plotted with Bigthan, and Mordecai reported it;Hatach~4~Esther 4:5~Esther sent Hatach to find out what troubled Mordecai;Harbonah|Harbona~4~Esther 7:9~Harbonah pointed out the gallows Haman built for Mordecai;Memucan~4~Esther 1:16~Memucan advised the king to depose Queen Vashti;Shaashgaz~5~Esther 2:14~Shaashgaz kept the concubines in the second house of the women;Mehuman~6~Esther 1:10~One of seven chamberlains sent to bring Queen Vashti;Biztha~6~Esther 1:10~One of seven chamberlains sent to bring Queen Vashti;Bigtha~6~Esther 1:10~One of seven chamberlains sent to bring Queen Vashti;Abagtha~6~Esther 1:10~One of seven chamberlains sent to bring Queen Vashti;Zethar~6~Esther 1:10~One of seven chamberlains sent to bring Queen Vashti;Carcas~6~Esther 1:10~One of seven chamberlains sent to bring Queen Vashti;Carshena~6~Esther 1:14~One of the seven princes of Persia and Media;Shethar~6~Esther 1:14~One of the seven princes of Persia and Media;Admatha~6~Esther 1:14~One of the seven princes of Persia and Media;Tarshish~6~Esther 1:14~One of the seven princes of Persia and Media;Meres~6~Esther 1:14~One of the seven princes of Persia and Media;Marsena~6~Esther 1:14~One of the seven princes of Persia and Media
+C@2026-12-22^Jesus^Name an “I am” saying of Jesus^John's Gospel records seven “I am” sayings with a picture, from the bread of life to the true vine.^Bread of Life|I am the bread of life~1~John 6:35~Said after feeding the five thousand;Light of the World|I am the light of the world~1~John 8:12~Whoever follows him shall not walk in darkness;Good Shepherd|I am the good shepherd~1~John 10:11~The good shepherd gives his life for the sheep;The Way, the Truth and the Life|Way Truth and Life|The Way~1~John 14:6~His answer to Thomas, who asked the way;Resurrection and the Life|The Resurrection~2~John 11:25~Said to Martha before raising Lazarus;True Vine|The Vine|I am the vine~2~John 15:1~His Father is the husbandman, the disciples the branches;The Door|Door of the Sheep|The Gate~2~John 10:9~Whoever enters by him shall be saved;Before Abraham was, I am|Before Abraham was|I Am~3~John 8:58~The crowd took up stones to throw at him;Alpha and Omega~3~Revelation 1:8~The beginning and the ending, the Almighty;With you always|I am with you alway|With you alway~3~Matthew 28:20~His promise at the Great Commission;Meek and lowly in heart|Meek and lowly|Gentle and humble~4~Matthew 11:29~Said with Come unto me, all ye that labour;First and the Last|The First and the Last~4~Revelation 1:17~Said to John, who fell at his feet as dead;Bright and Morning Star|Morning Star~4~Revelation 22:16~His closing self-description to the churches;Son of God|I am the Son of God~4~John 10:36~Said at the feast of the dedication;Root and Offspring of David|Root of David~5~Revelation 22:16~Named alongside the bright and morning star;I am he|I that speak unto thee am he~5~John 4:26~He revealed himself as Messiah to the Samaritan woman;Not of this world|I am not of this world|I am from above~5~John 8:23~Ye are from beneath, I am from above
+C@2026-12-23^Moses^Name a food or drink in Moses' story^In the wilderness the people told Moses they remembered Egypt's fish, cucumbers, melons, leeks, onions and garlic (Numbers 11:5).^Manna|Bread from heaven~1~Exodus 16:15~God gave manna as bread each morning in the wilderness;Quail|Quails~1~Exodus 16:13~Quails came up at evening and covered the camp;Water from the rock|Water~1~Exodus 17:6~Moses smote the rock in Horeb and water came out;Lamb|Passover lamb~2~Exodus 12:3~Each household took a lamb for the first Passover;Unleavened bread~2~Exodus 12:8~Eaten with the lamb on the night of the Passover;Milk and honey|Milk|Honey~2~Exodus 3:8~God promised Moses a land flowing with milk and honey;Bitter herbs~3~Exodus 12:8~Eaten with the roast lamb at the first Passover;Grapes|Cluster of grapes~3~Numbers 13:23~The spies Moses sent carried one cluster on a staff;Pomegranate|Pomegranates~4~Numbers 13:23~The spies Moses sent brought pomegranates from Eshcol;Fig|Figs~4~Numbers 13:23~The spies Moses sent brought figs back to the camp;Fish~4~Numbers 11:5~The people complained to Moses that they missed Egypt's fish;Cucumber|Cucumbers~5~Numbers 11:5~One of the foods of Egypt the people longed for;Melon|Melons~5~Numbers 11:5~The people remembered eating melons in Egypt;Leek|Leeks~5~Numbers 11:5~Listed among the foods the people craved from Egypt;Onion|Onions~5~Numbers 11:5~The people wept for Egypt's onions in the wilderness;Garlic|Garlick~6~Numbers 11:5~The last food named in the people's complaint to Moses;Wafers made with honey|Wafers~6~Exodus 16:31~Manna tasted like wafers made with honey
 
 `;
