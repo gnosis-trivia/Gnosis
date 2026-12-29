@@ -204,7 +204,7 @@ select,input{background:light-dark(rgb(255 255 255/.6),rgb(5 8 22/.42))!importan
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.legend,.word,.top,.dgrid .fig{--tint:rgb(18 24 56/.92)}.cc,.rev{--tint:var(--card)}}
 .pinfo{margin:10px 0 0;padding:10px 14px;border-left:3px solid var(--gold);border-radius:6px;background:light-dark(rgb(240 181 32/.10),rgb(240 181 32/.08))}.pinfo a{color:inherit;font-weight:800;text-decoration-color:var(--gold);text-underline-offset:3px}
 .rf{font-size:12.5px;color:var(--soft);white-space:nowrap}
-.vtabs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.vtabs button{font:700 12.5px/1 Overpass,system-ui,sans-serif;letter-spacing:.03em;margin:0;padding:9px 11px;min-height:34px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:var(--soft);cursor:pointer;box-shadow:none}.vtabs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1b1300}.vframe{display:block;width:100%;height:215px;border:0;border-radius:10px;background:#fff;color-scheme:light}.vlink{margin:8px 0 0!important;font-size:14px}.vsub{margin:12px 0 0;font-size:12.5px;color:var(--soft)}.pinfo .vnote.first{margin:0 0 8px;color:inherit}.pinfo .vref{margin:0}.pinfo .vtext{margin:6px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.5;font-style:italic}.pinfo .vnote{margin:8px 0 0;font-size:14.5px;color:var(--soft)}
+.vtabs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.vtabs button{font:700 12.5px/1 Overpass,system-ui,sans-serif;letter-spacing:.03em;margin:0;padding:9px 11px;min-height:34px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:var(--soft);cursor:pointer;box-shadow:none}.vtabs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1b1300}.vframe{display:block;width:100%;height:215px;border:0;border-radius:10px;background:#fff;color-scheme:light}.vframe.tall{height:480px;background:#121212}.vlink{margin:8px 0 0!important;font-size:14px}.vsub{margin:12px 0 0;font-size:12.5px;color:var(--soft)}.pinfo .vnote.first{margin:0 0 8px;color:inherit}.pinfo .vref{margin:0}.pinfo .vtext{margin:6px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.5;font-style:italic}.pinfo .vnote{margin:8px 0 0;font-size:14.5px;color:var(--soft)}
 
 /* ---------- the growing tree ----------
    IDEA: every answer feeds one root; Manna grows the trunk and crown; past 100 Manna the tree bears fruit.
@@ -409,11 +409,11 @@ select,input{background:light-dark(rgb(255 255 255/.6),rgb(5 8 22/.42))!importan
  <table class="stack" id="dTable"><thead><tr><th>Prompt</th><th>Your answer</th><th>Tier</th><th class="n">Manna</th></tr></thead><tbody></tbody></table>
 </div></section>
 </main>
-<footer class="band foot"><div class="wrap">Rarity tiers are editorial estimates of how often people name each answer. Bible answers follow the New King James Version, and wordings from the KJV, NIV, ESV, NLT, CSB, AMP and YLT are accepted too. Scripture marked NKJV is taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved. King James Version text is in the public domain. Other versions are shown by Biblia (Logos) or linked on Bible Gateway and belong to their publishers; worship song lists checked against artist discographies to November 2026. Your streak and best scores are saved only in this browser.<p class="credit">This Game is created By: Aloysius Lee Jian Xi via Ai just for fun</p></div></footer>
+<footer class="band foot"><div class="wrap">Rarity tiers are editorial estimates of how often people name each answer. Bible answers follow the New King James Version, and wordings from the KJV, NIV, ESV, NLT, CSB, AMP and YLT are accepted too. Unless marked otherwise, Scripture is taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved. King James Version text is in the public domain. Other versions are shown by Biblia (Logos) and YouVersion or linked on Bible Gateway and belong to their publishers; worship song lists checked against artist discographies to November 2026. Your streak and best scores are saved only in this browser.<p class="credit">This Game is created By: Aloysius Lee Jian Xi via Ai just for fun</p></div></footer>
 <div id="grow" role="dialog" aria-label="Your tree grew" hidden></div><div id="rays" aria-hidden="true"></div><div id="cpop" aria-hidden="true"></div><div class="deco" id="deco" aria-hidden="true" hidden></div><canvas id="fx" aria-hidden="true"></canvas><div id="flash" aria-hidden="true"></div>
 <script>window.GN_FIREBASE={"apiKey": "AIzaSyBDFR42M3I8JmpVYx52y4lBVN57CvUw4ok", "authDomain": "chokmah-garden.firebaseapp.com", "databaseURL": "https://chokmah-garden-default-rtdb.asia-southeast1.firebasedatabase.app", "projectId": "chokmah-garden", "storageBucket": "chokmah-garden.firebasestorage.app", "messagingSenderId": "868718706390", "appId": "1:868718706390:web:de0744340b2bdcf0df5377"};window.GN_EMBED=1;</script>
 <script src="room.js?v=362dac8112"></script>
-<script src="data.js?v=a986224930"></script>
+<script src="data.js?v=306138e4df"></script>
 <script src="engine.js?v=7c0effae2e"></script>
 <script>
 {
@@ -808,15 +808,20 @@ let KJV=window.GN_KJV||{};if(!window.GN_KJV)try{fetch('kjv.json?v=dcfe86db1c').t
 // ---------- Bible versions: NKJV first, KJV kept in the game, the rest a tap away ----------
 // KJV is public domain and stored in kjv.json. Every other version is copyrighted, so it is never copied into the game:
 // on the website it is shown live by Biblia's embedded reader, and elsewhere it is a link to Bible Gateway.
-const BV=[['NKJV','nkjv','New King James Version'],['KJV','','King James Version'],['NIV','niv','New International Version'],['ESV','esv','English Standard Version'],['NLT','nlt','New Living Translation'],['CSB','csb','Christian Standard Bible'],['AMP',null,'Amplified Bible'],['YLT','ylt',"Young's Literal Translation"]];
+const BV=[['NKJV','nkjv','New King James Version'],['KJV','','King James Version'],['NIV','niv','New International Version'],['ESV','esv','English Standard Version'],['NLT','nlt','New Living Translation'],['CSB','csb','Christian Standard Bible'],['AMP','amp','Amplified Bible'],['YLT','ylt',"Young's Literal Translation"]];
 let bver='NKJV';try{const v=localStorage.getItem('gnosis.bver');if(BV.some(b=>b[0]===v))bver=v}catch(e){}
 function refStart(r){const m=String(r).split(',')[0].replace(/^Psalms\b/,'Psalm').replace(/^Song of Songs/,'Song of Solomon').match(/^(.+? \d+)(?::(\d+))?/);return m?m[1]+(m[2]?':'+m[2]:''):r}
 function bgURL(r,v){return 'https://www.biblegateway.com/passage/?search='+encodeURIComponent(String(r).replace(/–/g,'-'))+'&version='+v}
+// The AMP isn't in Biblia's reader, so that tab opens YouVersion's own page for the verse.
+const YV='GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SNG ISA JER LAM EZK DAN HOS JOL AMO OBA JON MIC NAM HAB ZEP HAG ZEC MAL MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV'.split(' ');
+const YN='Genesis,Exodus,Leviticus,Numbers,Deuteronomy,Joshua,Judges,Ruth,1 Samuel,2 Samuel,1 Kings,2 Kings,1 Chronicles,2 Chronicles,Ezra,Nehemiah,Esther,Job,Psalm,Proverbs,Ecclesiastes,Song of Solomon,Isaiah,Jeremiah,Lamentations,Ezekiel,Daniel,Hosea,Joel,Amos,Obadiah,Jonah,Micah,Nahum,Habakkuk,Zephaniah,Haggai,Zechariah,Malachi,Matthew,Mark,Luke,John,Acts,Romans,1 Corinthians,2 Corinthians,Galatians,Ephesians,Philippians,Colossians,1 Thessalonians,2 Thessalonians,1 Timothy,2 Timothy,Titus,Philemon,Hebrews,James,1 Peter,2 Peter,1 John,2 John,3 John,Jude,Revelation'.split(',');
+function ampURL(ref){const m=refStart(ref).match(/^(.+) (\d+)(?::(\d+))?$/),i=m?YN.indexOf(m[1]):-1;if(i<0)return'';const e=String(ref).split(',')[0].match(/:\d+[–-](\d+)$/);return'https://www.bible.com/bible/1588/'+YV[i]+'.'+m[2]+(m[3]?'.'+m[3]+(e?'-'+e[1]:''):'')+'.AMP'}
 function verseBody(ref){
  const b=BV.find(x=>x[0]===bver),vt=KJV[ref],kq=vt?`<blockquote class="vtext">“${esc(vt)}”</blockquote>`:'';
  const link=`<p class="vlink"><a href="${bgURL(ref,b[0])}" target="_blank" rel="noopener">${b[0]==='KJV'?'Read the whole passage':`Read ${esc(ref)} in the ${b[0]}`} →</a></p>`;
  if(b[0]==='KJV')return kq+link;
- if(window.GN_EMBED&&b[1])return `<iframe class="vframe" title="${esc(ref)}, ${b[2]}" referrerpolicy="no-referrer-when-downgrade" src="https://biblia.com/api/plugins/embeddedbible?layout=minimal&historyButtons=false&navigationBox=false&resourcePicker=false&shareButton=false&textSizeButton=false&startingReference=${encodeURIComponent(refStart(ref))}&resourceName=${b[1]}"></iframe>`+link;
+ if(window.GN_EMBED&&b[0]==='AMP'&&ampURL(ref))return `<iframe class="vframe tall" title="${esc(ref)}, ${b[2]}" src="${ampURL(ref)}"></iframe>`+link;
+ if(window.GN_EMBED&&b[1]&&b[0]!=='AMP')return `<iframe class="vframe" title="${esc(ref)}, ${b[2]}" referrerpolicy="no-referrer-when-downgrade" src="https://biblia.com/api/plugins/embeddedbible?layout=minimal&historyButtons=false&navigationBox=false&resourcePicker=false&shareButton=false&textSizeButton=false&startingReference=${encodeURIComponent(refStart(ref))}&resourceName=${b[1]}"></iframe>`+link;
  return link+(kq?`<p class="vsub">King James Version</p>${kq}`:'');
 }
 function pickInfo(p,a){
@@ -1045,7 +1050,7 @@ const MP=(()=>{
 drawHome();refresh();
 }
 </script>
-<script>(function(){var B="c3f476958d7a",K="gnUpd";function chk(){if(document.hidden)return;
+<script>(function(){var B="813623bc13e6",K="gnUpd";function chk(){if(document.hidden)return;
 fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){
 if(!j||!j.v||j.v===B)return;var h=document.getElementById("home");if(h&&h.hidden)return;
 try{if(sessionStorage.getItem(K)===j.v)return;sessionStorage.setItem(K,j.v)}catch(e){}
