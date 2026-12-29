@@ -204,7 +204,7 @@ select,input{background:light-dark(rgb(255 255 255/.6),rgb(5 8 22/.42))!importan
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.legend,.word,.top,.dgrid .fig{--tint:rgb(18 24 56/.92)}.cc,.rev{--tint:var(--card)}}
 .pinfo{margin:10px 0 0;padding:10px 14px;border-left:3px solid var(--gold);border-radius:6px;background:light-dark(rgb(240 181 32/.10),rgb(240 181 32/.08))}.pinfo a{color:inherit;font-weight:800;text-decoration-color:var(--gold);text-underline-offset:3px}
 .rf{font-size:12.5px;color:var(--soft);white-space:nowrap}
-.pinfo .vref{margin:0}.pinfo .vtext{margin:6px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.5;font-style:italic}.pinfo .vnote{margin:8px 0 0;font-size:14.5px;color:var(--soft)}
+.vtabs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.vtabs button{font:700 12.5px/1 Overpass,system-ui,sans-serif;letter-spacing:.03em;margin:0;padding:9px 11px;min-height:34px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:var(--soft);cursor:pointer;box-shadow:none}.vtabs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1b1300}.vframe{display:block;width:100%;height:215px;border:0;border-radius:10px;background:#fff;color-scheme:light}.vlink{margin:8px 0 0!important;font-size:14px}.vsub{margin:12px 0 0;font-size:12.5px;color:var(--soft)}.pinfo .vnote.first{margin:0 0 8px;color:inherit}.pinfo .vref{margin:0}.pinfo .vtext{margin:6px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.5;font-style:italic}.pinfo .vnote{margin:8px 0 0;font-size:14.5px;color:var(--soft)}
 
 /* ---------- the growing tree ----------
    IDEA: every answer feeds one root; Manna grows the trunk and crown; past 100 Manna the tree bears fruit.
@@ -402,18 +402,18 @@ select,input{background:light-dark(rgb(255 255 255/.6),rgb(5 8 22/.42))!importan
    <div class="cta" style="margin-top:18px"><button class="go" id="share">Copy result</button><button class="alt" id="again">Play again</button><button class="alt" id="homeBtn">Home</button></div>
    <p class="small" id="copied" aria-live="polite"></p>
    <pre id="shareTxt" hidden></pre>
-   <div class="rooted"><h3>Rooted in Him</h3><p>The more time you spend with the Lord, the deeper your roots grow and the more fruit you bear.</p><p class="rv">“He that abideth in me, and I in him, the same bringeth forth much fruit.” <span>John 15:5, KJV</span></p></div>
+   <div class="rooted"><h3>Rooted in Him</h3><p>The more time you spend with the Lord, the deeper your roots grow and the more fruit you bear.</p><p class="rv">“He who abides in Me, and I in him, bears much fruit.” <span>John 15:5, NKJV</span></p></div>
   </div>
   <div class="dscene"><div class="scene" id="doneMap"></div><p class="small" id="dTree"></p></div>
  </div>
  <table class="stack" id="dTable"><thead><tr><th>Prompt</th><th>Your answer</th><th>Tier</th><th class="n">Manna</th></tr></thead><tbody></tbody></table>
 </div></section>
 </main>
-<footer class="band foot"><div class="wrap">Rarity tiers are editorial estimates of how often people name each answer. Scripture details follow common English translations; verse text is quoted from the King James Version (public domain); worship song lists checked against artist discographies to November 2026. Your streak and best scores are saved only in this browser.<p class="credit">This Game is created By: Aloysius Lee Jian Xi via Ai just for fun</p></div></footer>
+<footer class="band foot"><div class="wrap">Rarity tiers are editorial estimates of how often people name each answer. Bible answers follow the New King James Version, and wordings from the KJV, NIV, ESV, NLT, CSB, AMP and YLT are accepted too. Scripture marked NKJV is taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved. King James Version text is in the public domain. Other versions are shown by Biblia (Logos) or linked on Bible Gateway and belong to their publishers; worship song lists checked against artist discographies to November 2026. Your streak and best scores are saved only in this browser.<p class="credit">This Game is created By: Aloysius Lee Jian Xi via Ai just for fun</p></div></footer>
 <div id="grow" role="dialog" aria-label="Your tree grew" hidden></div><div id="rays" aria-hidden="true"></div><div id="cpop" aria-hidden="true"></div><div class="deco" id="deco" aria-hidden="true" hidden></div><canvas id="fx" aria-hidden="true"></canvas><div id="flash" aria-hidden="true"></div>
-<script>window.GN_FIREBASE={"apiKey": "AIzaSyBDFR42M3I8JmpVYx52y4lBVN57CvUw4ok", "authDomain": "chokmah-garden.firebaseapp.com", "databaseURL": "https://chokmah-garden-default-rtdb.asia-southeast1.firebasedatabase.app", "projectId": "chokmah-garden", "storageBucket": "chokmah-garden.firebasestorage.app", "messagingSenderId": "868718706390", "appId": "1:868718706390:web:de0744340b2bdcf0df5377"};</script>
+<script>window.GN_FIREBASE={"apiKey": "AIzaSyBDFR42M3I8JmpVYx52y4lBVN57CvUw4ok", "authDomain": "chokmah-garden.firebaseapp.com", "databaseURL": "https://chokmah-garden-default-rtdb.asia-southeast1.firebasedatabase.app", "projectId": "chokmah-garden", "storageBucket": "chokmah-garden.firebasestorage.app", "messagingSenderId": "868718706390", "appId": "1:868718706390:web:de0744340b2bdcf0df5377"};window.GN_EMBED=1;</script>
 <script src="room.js?v=362dac8112"></script>
-<script src="data.js?v=b969c90139"></script>
+<script src="data.js?v=a986224930"></script>
 <script src="engine.js?v=7c0effae2e"></script>
 <script>
 {
@@ -805,12 +805,28 @@ function spotifyURL(p,a){
  return 'https://open.spotify.com/search/'+encodeURIComponent(((a.song?a.song.bare:a.name)+' '+ar).trim());
 }
 let KJV=window.GN_KJV||{};if(!window.GN_KJV)try{fetch('kjv.json?v=dcfe86db1c').then(r=>r.ok?r.json():{}).then(j=>{KJV=j||{}}).catch(()=>{})}catch(e){}
+// ---------- Bible versions: NKJV first, KJV kept in the game, the rest a tap away ----------
+// KJV is public domain and stored in kjv.json. Every other version is copyrighted, so it is never copied into the game:
+// on the website it is shown live by Biblia's embedded reader, and elsewhere it is a link to Bible Gateway.
+const BV=[['NKJV','nkjv','New King James Version'],['KJV','','King James Version'],['NIV','niv','New International Version'],['ESV','esv','English Standard Version'],['NLT','nlt','New Living Translation'],['CSB','csb','Christian Standard Bible'],['AMP',null,'Amplified Bible'],['YLT','ylt',"Young's Literal Translation"]];
+let bver='NKJV';try{const v=localStorage.getItem('gnosis.bver');if(BV.some(b=>b[0]===v))bver=v}catch(e){}
+function refStart(r){const m=String(r).split(',')[0].replace(/^Psalms\b/,'Psalm').replace(/^Song of Songs/,'Song of Solomon').match(/^(.+? \d+)(?::(\d+))?/);return m?m[1]+(m[2]?':'+m[2]:''):r}
+function bgURL(r,v){return 'https://www.biblegateway.com/passage/?search='+encodeURIComponent(String(r).replace(/–/g,'-'))+'&version='+v}
+function verseBody(ref){
+ const b=BV.find(x=>x[0]===bver),vt=KJV[ref],kq=vt?`<blockquote class="vtext">“${esc(vt)}”</blockquote>`:'';
+ const link=`<p class="vlink"><a href="${bgURL(ref,b[0])}" target="_blank" rel="noopener">${b[0]==='KJV'?'Read the whole passage':`Read ${esc(ref)} in the ${b[0]}`} →</a></p>`;
+ if(b[0]==='KJV')return kq+link;
+ if(window.GN_EMBED&&b[1])return `<iframe class="vframe" title="${esc(ref)}, ${b[2]}" referrerpolicy="no-referrer-when-downgrade" src="https://biblia.com/api/plugins/embeddedbible?layout=minimal&historyButtons=false&navigationBox=false&resourcePicker=false&shareButton=false&textSizeButton=false&startingReference=${encodeURIComponent(refStart(ref))}&resourceName=${b[1]}"></iframe>`+link;
+ return link+(kq?`<p class="vsub">King James Version</p>${kq}`:'');
+}
 function pickInfo(p,a){
  if(p.cat==='w')return `<p class="pinfo"><a href="${spotifyURL(p,a)}" target="_blank" rel="noopener">Give your pick a listen →</a> <span class="rf">${esc(a.song?a.song.bare:a.name)} on Spotify</span></p>`;
  if(!a.ref&&!a.note)return '';
- const vt=a.ref&&KJV[a.ref];
- return `<div class="pinfo">${a.ref?`<p class="vref"><b>${esc(a.ref)}</b> <span class="rf">KJV</span></p>`:''}${vt?`<blockquote class="vtext">“${esc(vt)}”</blockquote>`:''}${a.note?`<p class="vnote">${esc(a.note)}</p>`:''}</div>`;
+ return `<div class="pinfo">${a.note?`<p class="vnote first">${esc(a.note)}</p>`:''}${a.ref?`<p class="vref"><b>${esc(a.ref)}</b></p><div class="vtabs" role="group" aria-label="Bible version">${BV.map(b=>`<button type="button" data-ver="${b[0]}" aria-pressed="${b[0]===bver}" title="${b[2]}">${b[0]}</button>`).join('')}</div><div class="vbox" data-ref="${esc(a.ref)}">${verseBody(a.ref)}</div>`:''}</div>`;
 }
+document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-ver]');if(!t)return;
+ bver=t.dataset.ver;try{localStorage.setItem('gnosis.bver',bver)}catch(e){}
+ document.querySelectorAll('.pinfo').forEach(pi=>{pi.querySelectorAll('[data-ver]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ver===bver)));const vb=pi.querySelector('.vbox');if(vb)vb.innerHTML=verseBody(vb.dataset.ref)})});
 function reveal(m,why,said){
  clearInterval(timer);G.done=true;const p=G.items[G.i],t=m?m.t:0,tier=T[t];
  const prev=G.pts,i0=G.res.length;G.pts+=tier.p;G.res.push({q:p.q,a:m?m.name:'—',said:said||'',t});setLum();celebrate(t);decoKick(t);
@@ -1029,7 +1045,7 @@ const MP=(()=>{
 drawHome();refresh();
 }
 </script>
-<script>(function(){var B="d8fc0444e6ad",K="gnUpd";function chk(){if(document.hidden)return;
+<script>(function(){var B="c3f476958d7a",K="gnUpd";function chk(){if(document.hidden)return;
 fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){
 if(!j||!j.v||j.v===B)return;var h=document.getElementById("home");if(h&&h.hidden)return;
 try{if(sessionStorage.getItem(K)===j.v)return;sessionStorage.setItem(K,j.v)}catch(e){}
