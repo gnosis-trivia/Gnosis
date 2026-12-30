@@ -30,7 +30,7 @@ T = '<title>Gnosis : Christian trivia</title>'
 D_ = '<script src="data.js"></script>'
 assert src.count(T) == 1 and src.count(D_) == 1, 'unexpected index.html layout'
 src = src.replace(T, T + '\n' + meta)
-src = src.replace(D_, f'<script>window.GN_FIREBASE={json.dumps(CFG)};window.GN_EMBED=1;</script>\n<script src="room.js"></script>\n' + D_)
+src = src.replace(D_, f'<script>window.GN_FIREBASE={json.dumps(CFG)};</script>\n<script src="room.js"></script>\n' + D_)
 # Cache-busting: browsers (Safari especially) keep old copies of these files for up to 10 minutes otherwise.
 import hashlib, os
 for f in ('room.js', 'data.js', 'engine.js'):

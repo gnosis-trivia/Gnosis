@@ -204,7 +204,10 @@ select,input{background:light-dark(rgb(255 255 255/.6),rgb(5 8 22/.42))!importan
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.legend,.word,.top,.dgrid .fig{--tint:rgb(18 24 56/.92)}.cc,.rev{--tint:var(--card)}}
 .pinfo{margin:10px 0 0;padding:10px 14px;border-left:3px solid var(--gold);border-radius:6px;background:light-dark(rgb(240 181 32/.10),rgb(240 181 32/.08))}.pinfo a{color:inherit;font-weight:800;text-decoration-color:var(--gold);text-underline-offset:3px}
 .rf{font-size:12.5px;color:var(--soft);white-space:nowrap}
-.vtabs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.vtabs button{font:700 12.5px/1 Overpass,system-ui,sans-serif;letter-spacing:.03em;margin:0;padding:9px 11px;min-height:34px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:var(--soft);cursor:pointer;box-shadow:none}.vtabs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1b1300}.vframe{display:block;width:100%;height:215px;border:0;border-radius:10px;background:#fff;color-scheme:light}.vframe.tall{height:480px;background:#121212}.vlink{margin:8px 0 0!important;font-size:14px}.vsub{margin:12px 0 0;font-size:12.5px;color:var(--soft)}.pinfo .vnote.first{margin:0 0 8px;color:inherit}.pinfo .vref{margin:0}.pinfo .vtext{margin:6px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.5;font-style:italic}.pinfo .vnote{margin:8px 0 0;font-size:14.5px;color:var(--soft)}
+.vtext.own{max-height:300px;overflow:auto;-webkit-overflow-scrolling:touch}.vtext.own sup{font:700 .68em/1 Overpass,system-ui,sans-serif;opacity:.65;margin-right:3px}
+button.vfile{font:700 14px/1.2 Overpass,system-ui,sans-serif;margin:0;padding:10px 14px;min-height:40px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:inherit;cursor:pointer;box-shadow:none}
+.myb{width:min(460px,calc(100vw - 32px));max-height:calc(100dvh - 40px);overflow:auto;border:1px solid var(--line);border-radius:18px;background:var(--card);color:var(--ink);padding:22px}.myb::backdrop{background:rgb(4 7 18/.72)}.myb h2{margin:0 0 8px;font:700 22px/1.2 Cinzel,serif}.myb p{margin:0 0 12px}.myb ul{list-style:none;margin:0 0 14px;padding:0;border-top:1px solid var(--line)}.myb li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}.myb .pick{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:999px;background:var(--gold);color:#1b1300;font-weight:800;cursor:pointer;margin:0 0 12px}.myb input[type=file]{position:absolute;width:1px;height:1px;opacity:0}.myb .pick:focus-within{outline:3px solid var(--ink);outline-offset:2px}.myb .msg:empty{display:none}.myb .msg{font-weight:700}
+.vtabs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.vtabs button{font:700 12.5px/1 Overpass,system-ui,sans-serif;letter-spacing:.03em;margin:0;padding:9px 11px;min-height:34px;border-radius:999px;border:1.5px solid currentColor;background:transparent;color:var(--soft);cursor:pointer;box-shadow:none}.vtabs button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1b1300}.vlink{margin:8px 0 0!important;font-size:14px}.vsub{margin:12px 0 0;font-size:12.5px;color:var(--soft)}.pinfo .vnote.first{margin:0 0 8px;color:inherit}.pinfo .vref{margin:0}.pinfo .vtext{margin:6px 0 0;font-family:Georgia,'Times New Roman',serif;font-size:16px;line-height:1.5;font-style:italic}.pinfo .vnote{margin:8px 0 0;font-size:14.5px;color:var(--soft)}
 
 /* ---------- the growing tree ----------
    IDEA: every answer feeds one root; Manna grows the trunk and crown; past 100 Manna the tree bears fruit.
@@ -409,9 +412,14 @@ select,input{background:light-dark(rgb(255 255 255/.6),rgb(5 8 22/.42))!importan
  <table class="stack" id="dTable"><thead><tr><th>Prompt</th><th>Your answer</th><th>Tier</th><th class="n">Manna</th></tr></thead><tbody></tbody></table>
 </div></section>
 </main>
-<footer class="band foot"><div class="wrap">Rarity tiers are editorial estimates of how often people name each answer. Bible answers follow the New King James Version, and wordings from the KJV, NIV, ESV, NLT, CSB, AMP and YLT are accepted too. Unless marked otherwise, Scripture is taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved. King James Version text is in the public domain. Other versions are shown by Biblia (Logos) and YouVersion or linked on Bible Gateway and belong to their publishers; worship song lists checked against artist discographies to November 2026. Your streak and best scores are saved only in this browser.<p class="credit">This Game is created By: Aloysius Lee Jian Xi via Ai just for fun</p></div></footer>
+<dialog class="myb" id="myb" aria-labelledby="mybH"><h2 id="mybH">My Bible files</h2>
+<p>Add your own Bible file and the game shows verses from it. The file stays in this browser on this device. It is never uploaded, and other players can't see it.</p>
+<label class="pick">Choose a file<input type="file" id="mybFile" accept=".json,application/json" multiple></label>
+<p class="msg" id="mybMsg" role="status"></p><ul id="mybList"></ul>
+<button type="button" class="vfile" data-mybclose>Done</button></dialog>
+<footer class="band foot"><div class="wrap">Rarity tiers are editorial estimates of how often people name each answer. Bible answers follow the New King James Version, and wordings from the KJV, NIV, ESV, NLT, CSB, AMP and YLT are accepted too. Unless marked otherwise, Scripture is taken from the New King James Version®. Copyright © 1982 by Thomas Nelson. Used by permission. All rights reserved. Young's Literal Translation and the King James Version are in the public domain. Other versions are linked on Bible Gateway and belong to their publishers; worship song lists checked against artist discographies to November 2026. Your streak and best scores are saved only in this browser.<p style="margin:14px 0"><button type="button" class="vfile" data-mybibles>My Bible files</button></p><p class="credit">This Game is created By: Aloysius Lee Jian Xi via Ai just for fun</p></div></footer>
 <div id="grow" role="dialog" aria-label="Your tree grew" hidden></div><div id="rays" aria-hidden="true"></div><div id="cpop" aria-hidden="true"></div><div class="deco" id="deco" aria-hidden="true" hidden></div><canvas id="fx" aria-hidden="true"></canvas><div id="flash" aria-hidden="true"></div>
-<script>window.GN_FIREBASE={"apiKey": "AIzaSyBDFR42M3I8JmpVYx52y4lBVN57CvUw4ok", "authDomain": "chokmah-garden.firebaseapp.com", "databaseURL": "https://chokmah-garden-default-rtdb.asia-southeast1.firebasedatabase.app", "projectId": "chokmah-garden", "storageBucket": "chokmah-garden.firebasestorage.app", "messagingSenderId": "868718706390", "appId": "1:868718706390:web:de0744340b2bdcf0df5377"};window.GN_EMBED=1;</script>
+<script>window.GN_FIREBASE={"apiKey": "AIzaSyBDFR42M3I8JmpVYx52y4lBVN57CvUw4ok", "authDomain": "chokmah-garden.firebaseapp.com", "databaseURL": "https://chokmah-garden-default-rtdb.asia-southeast1.firebasedatabase.app", "projectId": "chokmah-garden", "storageBucket": "chokmah-garden.firebasestorage.app", "messagingSenderId": "868718706390", "appId": "1:868718706390:web:de0744340b2bdcf0df5377"};</script>
 <script src="room.js?v=362dac8112"></script>
 <script src="data.js?v=5b3a8c7de9"></script>
 <script src="engine.js?v=7c0effae2e"></script>
@@ -805,33 +813,73 @@ function spotifyURL(p,a){
  return 'https://open.spotify.com/search/'+encodeURIComponent(((a.song?a.song.bare:a.name)+' '+ar).trim());
 }
 let KJV=window.GN_KJV||{};if(!window.GN_KJV)try{fetch('kjv.json?v=3fa9e6a92d').then(r=>r.ok?r.json():{}).then(j=>{KJV=j||{}}).catch(()=>{})}catch(e){}
-// ---------- Bible versions: NKJV first, KJV kept in the game, the rest a tap away ----------
-// KJV is public domain and stored in kjv.json. Every other version is copyrighted, so it is never copied into the game:
-// on the website it is shown live by Biblia's embedded reader, and elsewhere it is a link to Bible Gateway.
-const BV=[['NKJV','nkjv','New King James Version'],['KJV','','King James Version'],['NIV','niv','New International Version'],['ESV','esv','English Standard Version'],['NLT','nlt','New Living Translation'],['CSB','csb','Christian Standard Bible'],['AMP','amp','Amplified Bible'],['YLT','ylt',"Young's Literal Translation"]];
+// ---------- Bible versions: NKJV first, KJV and YLT kept in the game ----------
+// KJV and YLT are public domain, so their text is stored with the game (kjv.json, ylt.json).
+// Every other version is copyrighted and is never copied into the game. A player can load their own Bible files
+// instead: they are read on the player's device, kept in this browser's IndexedDB, and never uploaded.
+const BV=[['NKJV','New King James Version'],['KJV','King James Version'],['NIV','New International Version'],['ESV','English Standard Version'],['NLT','New Living Translation'],['CSB','Christian Standard Bible'],['AMP','Amplified Bible'],['YLT',"Young's Literal Translation"]];
 let bver='NKJV';try{const v=localStorage.getItem('gnosis.bver');if(BV.some(b=>b[0]===v))bver=v}catch(e){}
-function refStart(r){const m=String(r).split(',')[0].replace(/^Psalms\b/,'Psalm').replace(/^Song of Songs/,'Song of Solomon').match(/^(.+? \d+)(?::(\d+))?/);return m?m[1]+(m[2]?':'+m[2]:''):r}
+const MYB={};let yltState=0;
 function bgURL(r,v){return 'https://www.biblegateway.com/passage/?search='+encodeURIComponent(String(r).replace(/–/g,'-'))+'&version='+v}
-// The AMP isn't in Biblia's reader, so that tab opens YouVersion's own page for the verse.
-const YV='GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SNG ISA JER LAM EZK DAN HOS JOL AMO OBA JON MIC NAM HAB ZEP HAG ZEC MAL MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV'.split(' ');
-const YN='Genesis,Exodus,Leviticus,Numbers,Deuteronomy,Joshua,Judges,Ruth,1 Samuel,2 Samuel,1 Kings,2 Kings,1 Chronicles,2 Chronicles,Ezra,Nehemiah,Esther,Job,Psalm,Proverbs,Ecclesiastes,Song of Solomon,Isaiah,Jeremiah,Lamentations,Ezekiel,Daniel,Hosea,Joel,Amos,Obadiah,Jonah,Micah,Nahum,Habakkuk,Zephaniah,Haggai,Zechariah,Malachi,Matthew,Mark,Luke,John,Acts,Romans,1 Corinthians,2 Corinthians,Galatians,Ephesians,Philippians,Colossians,1 Thessalonians,2 Thessalonians,1 Timothy,2 Timothy,Titus,Philemon,Hebrews,James,1 Peter,2 Peter,1 John,2 John,3 John,Jude,Revelation'.split(',');
-function ampURL(ref){const m=refStart(ref).match(/^(.+) (\d+)(?::(\d+))?$/),i=m?YN.indexOf(m[1]):-1;if(i<0)return'';const e=String(ref).split(',')[0].match(/:\d+[–-](\d+)$/);return'https://www.bible.com/bible/1588/'+YV[i]+'.'+m[2]+(m[3]?'.'+m[3]+(e?'-'+e[1]:''):'')+'.AMP'}
-function verseBody(ref){
- const b=BV.find(x=>x[0]===bver),vt=KJV[ref],kq=vt?`<blockquote class="vtext">“${esc(vt)}”</blockquote>`:'';
- const link=`<p class="vlink"><a href="${bgURL(ref,b[0])}" target="_blank" rel="noopener">${b[0]==='KJV'?'Read the whole passage':`Read ${esc(ref)} in the ${b[0]}`} →</a></p>`;
- if(b[0]==='KJV')return kq+link;
- if(window.GN_EMBED&&b[0]==='AMP'&&ampURL(ref))return `<iframe class="vframe tall" title="${esc(ref)}, ${b[2]}" src="${ampURL(ref)}"></iframe>`+link;
- if(window.GN_EMBED&&b[1]&&b[0]!=='AMP')return `<iframe class="vframe" title="${esc(ref)}, ${b[2]}" referrerpolicy="no-referrer-when-downgrade" src="https://biblia.com/api/plugins/embeddedbible?layout=minimal&historyButtons=false&navigationBox=false&resourcePicker=false&shareButton=false&textSizeButton=false&startingReference=${encodeURIComponent(refStart(ref))}&resourceName=${b[1]}"></iframe>`+link;
- return link+(kq?`<p class="vsub">King James Version</p>${kq}`:'');
+const bkey=n=>String(n).toLowerCase().replace(/^psalm$/,'psalms').replace(/^song of songs$/,'song of solomon').replace(/[^a-z0-9]/g,'');
+function bibleIndex(j){const m={};j.books.forEach(b=>{m[bkey(b.name)]=b.chapters});return m}
+function refVerses(ref,ix){ // -> [[chapter, verse, text], ...] for "John 3:16", "Genesis 22:1–14", "Psalm 23", "Exodus 1:5–2:3", "Daniel 2:31–45, 7:3"
+ const out=[];let ch=null,c=0;
+ for(const part of String(ref).split(/[,;]\s*/)){
+  let m=part.match(/^((?:[1-3] )?[A-Za-z][A-Za-z ]*?) (\d+)(?::(\d+))?(?:[–-](?:(\d+):)?(\d+))?$/),c2,v1,v2;
+  if(m){ch=ix[bkey(m[1])];if(!ch)return out;c=+m[2];if(m[3]){v1=+m[3];c2=m[4]?+m[4]:c;v2=m[5]?+m[5]:v1}else{v1=1;c2=m[5]?+m[5]:c;v2=999}}
+  else{m=part.match(/^(?:(\d+):)?(\d+)(?:[–-](\d+))?$/);if(!m||!ch)continue;if(m[1])c=+m[1];c2=c;v1=+m[2];v2=m[3]?+m[3]:v1}
+  for(let x=c;x<=c2;x++){const vs=ch[x-1]||[];for(let v=x===c?v1:1;v<=(x===c2?Math.min(v2,vs.length):vs.length);v++)out.push([x,v,vs[v-1]||(v===v1&&x===c&&vs[v-2])||''])}
+ }
+ return out;
 }
+function ownText(ref,ab){
+ const vs=refVerses(ref,MYB[ab]).filter(v=>v[2]),max=8,cut=vs.slice(0,max),many=new Set(vs.map(v=>v[0])).size>1;
+ if(!cut.length)return `<p class="vsub">This verse isn't in the main text of the ${ab}.</p>`;
+ return `<blockquote class="vtext own">${cut.map(v=>(vs.length>1?`<sup>${many?v[0]+':':''}${v[1]}</sup>`:'')+esc(v[2])).join(' ')}${vs.length>max?' …':''}</blockquote>`;
+}
+function loadYLT(){if(yltState)return;yltState=1;fetch('ylt.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{if(!MYB.YLT)MYB.YLT=bibleIndex(j);yltState=2;verseRefresh()}).catch(()=>{yltState=3;verseRefresh()})}
+function verseBody(ref){
+ const b=BV.find(x=>x[0]===bver),ab=b[0],vt=KJV[ref],kq=vt?`<blockquote class="vtext">“${esc(vt)}”</blockquote>`:'';
+ if(MYB[ab])return ownText(ref,ab);
+ const link=`<p class="vlink"><a href="${bgURL(ref,ab)}" target="_blank" rel="noopener">${ab==='KJV'?'Read the whole passage':`Read ${esc(ref)} in the ${ab}`} →</a></p>`;
+ if(ab==='KJV')return kq+link;
+ if(ab==='YLT'){loadYLT();return yltState===3?link:'<p class="vsub" role="status">Loading the YLT…</p>'}
+ return (kq?`<p class="vsub">King James Version</p>${kq}`:'')+link+`<p class="vlink"><button type="button" class="vfile" data-mybibles>Use my own ${ab} file</button></p>`;
+}
+function verseRefresh(){document.querySelectorAll('.pinfo').forEach(pi=>{pi.querySelectorAll('[data-ver]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ver===bver)));const vb=pi.querySelector('.vbox');if(vb)vb.innerHTML=verseBody(vb.dataset.ref)})}
+// --- the player's own Bible files, on this device only
+function bdb(){return new Promise((ok,no)=>{try{const q=indexedDB.open('gnosis-bibles',1);q.onupgradeneeded=()=>q.result.createObjectStore('b');q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)}catch(e){no(e)}})}
+function bdo(mode,fn){return bdb().then(d=>new Promise((ok,no)=>{const t=d.transaction('b',mode),q=fn(t.objectStore('b'));t.oncomplete=()=>{d.close();ok(q&&q.result)};t.onerror=t.onabort=()=>{d.close();no(t.error)}}))}
+const myNames=new Set();
+function myList(){const el=$('mybList');if(!el)return;el.innerHTML=myNames.size?BV.filter(b=>myNames.has(b[0])).map(b=>`<li><span><b>${b[0]}</b> ${b[1]}</span><button type="button" class="vfile" data-mybdel="${b[0]}" aria-label="Remove ${b[0]}">Remove</button></li>`).join(''):'<li>No files added yet.</li>'}
+function readBibles(j){const L=Array.isArray(j)?j:j&&j.bibles?j.bibles:[j],ok=[];
+ for(const b of L){const ab=String(b&&b.abbreviation||'').toUpperCase();if(BV.some(x=>x[0]===ab)&&ab!=='KJV'&&Array.isArray(b.books)&&b.books.length>=27&&b.books.every(k=>k&&k.name&&Array.isArray(k.chapters)))ok.push([ab,{abbreviation:ab,books:b.books.map(k=>({name:k.name,chapters:k.chapters}))}])}
+ return ok}
+async function addBibles(files){
+ const say=t=>{$('mybMsg').textContent=t};let got=[],bad=[],saved=true;say('Reading your file…');await new Promise(r=>setTimeout(r,30));
+ for(const f of files){try{const ok=readBibles(JSON.parse(await f.text()));if(!ok.length)throw 0;
+   for(const [ab,b] of ok){MYB[ab]=bibleIndex(b);myNames.add(ab);got.push(ab);try{await bdo('readwrite',s=>s.put(b,ab))}catch(e){saved=false}}}catch(e){bad.push(f.name)}}
+ try{if(got.length&&navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})}catch(e){}
+ myList();verseRefresh();
+ say((got.length?`Added ${got.join(', ')}.${saved?'':' This browser could not save it, so it lasts until you close the game.'}`:'')+(bad.length?` Could not read ${bad.join(', ')}. Choose a Bible file in the game's JSON format, such as my-bibles.json. A PDF won't work here.`:''));
+}
+function openMyBibles(){myList();$('mybMsg').textContent='';const d=$('myb');if(d.showModal){if(!d.open)d.showModal()}else d.setAttribute('open','')}
+document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-mybibles],[data-mybdel],[data-mybclose]');if(!t)return;
+ if('mybibles'in t.dataset)return openMyBibles();
+ if('mybclose'in t.dataset){const d=$('myb');d.close?d.close():d.removeAttribute('open');if(location.hash==='#bibles')history.replaceState(null,'',location.pathname+location.search);return}
+ const ab=t.dataset.mybdel;myNames.delete(ab);delete MYB[ab];if(ab==='YLT')yltState=0;bdo('readwrite',s=>s.delete(ab)).catch(()=>{});myList();verseRefresh();$('mybMsg').textContent=`Removed ${ab} from this device.`});
+$('mybFile').addEventListener('change',e=>{const fs=[...e.target.files];e.target.value='';if(fs.length)addBibles(fs)});
+bdo('readonly',s=>s.getAllKeys()).then(async ks=>{for(const k of ks||[]){const b=await bdo('readonly',s=>s.get(k));if(b&&b.books){MYB[k]=bibleIndex(b);myNames.add(k)}}myList();verseRefresh()}).catch(()=>{});
+if(location.hash==='#bibles')setTimeout(openMyBibles,0);addEventListener('hashchange',()=>{if(location.hash==='#bibles')openMyBibles()});
 function pickInfo(p,a){
  if(p.cat==='w')return `<p class="pinfo"><a href="${spotifyURL(p,a)}" target="_blank" rel="noopener">Give your pick a listen →</a> <span class="rf">${esc(a.song?a.song.bare:a.name)} on Spotify</span></p>`;
  if(!a.ref&&!a.note)return '';
- return `<div class="pinfo">${a.note?`<p class="vnote first">${esc(a.note)}</p>`:''}${a.ref?`<p class="vref"><b>${esc(a.ref)}</b></p><div class="vtabs" role="group" aria-label="Bible version">${BV.map(b=>`<button type="button" data-ver="${b[0]}" aria-pressed="${b[0]===bver}" title="${b[2]}">${b[0]}</button>`).join('')}</div><div class="vbox" data-ref="${esc(a.ref)}">${verseBody(a.ref)}</div>`:''}</div>`;
+ return `<div class="pinfo">${a.note?`<p class="vnote first">${esc(a.note)}</p>`:''}${a.ref?`<p class="vref"><b>${esc(a.ref)}</b></p><div class="vtabs" role="group" aria-label="Bible version">${BV.map(b=>`<button type="button" data-ver="${b[0]}" aria-pressed="${b[0]===bver}" title="${b[1]}">${b[0]}</button>`).join('')}</div><div class="vbox" data-ref="${esc(a.ref)}">${verseBody(a.ref)}</div>`:''}</div>`;
 }
 document.addEventListener('click',e=>{const t=e.target.closest&&e.target.closest('[data-ver]');if(!t)return;
  bver=t.dataset.ver;try{localStorage.setItem('gnosis.bver',bver)}catch(e){}
- document.querySelectorAll('.pinfo').forEach(pi=>{pi.querySelectorAll('[data-ver]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.ver===bver)));const vb=pi.querySelector('.vbox');if(vb)vb.innerHTML=verseBody(vb.dataset.ref)})});
+ verseRefresh()});
 function reveal(m,why,said){
  clearInterval(timer);G.done=true;const p=G.items[G.i],t=m?m.t:0,tier=T[t];
  const prev=G.pts,i0=G.res.length;G.pts+=tier.p;G.res.push({q:p.q,a:m?m.name:'—',said:said||'',t});setLum();celebrate(t);decoKick(t);
@@ -1050,7 +1098,7 @@ const MP=(()=>{
 drawHome();refresh();
 }
 </script>
-<script>(function(){var B="527c47bfffd2",K="gnUpd";function chk(){if(document.hidden)return;
+<script>(function(){var B="ad5a0d40ea02",K="gnUpd";function chk(){if(document.hidden)return;
 fetch("version.json?t="+Date.now(),{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(j){
 if(!j||!j.v||j.v===B)return;var h=document.getElementById("home");if(h&&h.hidden)return;
 try{if(sessionStorage.getItem(K)===j.v)return;sessionStorage.setItem(K,j.v)}catch(e){}
@@ -1058,5 +1106,3 @@ fetch(location.pathname,{cache:"reload"}).catch(function(){}).then(function(){lo
 addEventListener("load",function(){setTimeout(chk,1500)});document.addEventListener("visibilitychange",function(){if(!document.hidden)chk()})})();</script>
 </body>
 </html>
-
-</body></html>
